@@ -1189,11 +1189,11 @@
     },
     "JdsubPZs": {
       "app_name": "Firefox Beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-11-29"
     },
     "dH8lkFZi": {
       "app_name": "Firefox Focus",
@@ -1509,11 +1509,11 @@
     },
     "rFLkfNSu": {
       "app_name": "Hadge",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-03-10"
+      "last_modify": "2026-11-29"
     },
     "JUOB0hwr": {
       "app_name": "HandCash (BETA)",
@@ -2069,11 +2069,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Office",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-06"
+      "last_modify": "2026-11-29"
     },
     "LtgPLzrQ": {
       "app_name": "Microsoft OneDrive",
@@ -4751,11 +4751,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-11-29"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -4807,11 +4807,11 @@
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-24"
+      "last_modify": "2026-11-29"
     },
     "lNC9vsQM": {
       "app_name": "Icon Simulator beta",
@@ -5049,11 +5049,11 @@
     },
     "syX6IOJF": {
       "app_name": "Life360: Find Friends & Family beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-04-22"
+      "last_modify": "2026-11-29"
     },
     "PxpSW79P": {
       "app_name": "Shadow PC beta",
@@ -5785,11 +5785,11 @@
     },
     "TX83Mn7J": {
       "app_name": "知乎",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-15"
+      "last_modify": "2026-11-29"
     },
     "0x2bROvq": {
       "app_name": "石头阅读",
@@ -5937,11 +5937,11 @@
     },
     "IOgbaxds": {
       "app_name": "酷狗概念版",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-24"
+      "last_modify": "2026-11-29"
     },
     "Ioh7cC6o": {
       "app_name": "flomo浮墨",
@@ -5953,11 +5953,11 @@
     },
     "ZILJgZhU": {
       "app_name": "抖音",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-26"
+      "last_modify": "2026-11-29"
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 海量热门短剧随心看",
@@ -6025,11 +6025,11 @@
     },
     "iSTXkF4K": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-18"
+      "last_modify": "2026-11-29"
     },
     "dTUO1uyt": {
       "app_name": "番茄小说 - 热门短剧全本小说电子书阅读器",
@@ -6057,11 +6057,11 @@
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-11-29"
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
@@ -6458,13 +6458,13 @@
     },
     "1AlPbnLZ": {
       "app_name": "Home Assistant",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados",
         "macos"
       ],
-      "last_modify": "2026-11-26"
+      "last_modify": "2026-11-29"
     },
     "SHDm9HrJ": {
       "app_name": "Spectra - System Monitor",
@@ -6801,11 +6801,11 @@
     },
     "sx61JrRC": {
       "app_name": "抖音",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-26"
+      "last_modify": "2026-11-29"
     },
     "e86oEq6r": {
       "app_name": "微泰动态",
@@ -6825,11 +6825,11 @@
     },
     "XkGKTA71": {
       "app_name": "小红书 – 世界杯直播",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-25"
+      "last_modify": "2026-11-29"
     },
     "wAYQpuS6": {
       "app_name": "唱吧",
@@ -6881,11 +6881,11 @@
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-26"
+      "last_modify": "2026-11-29"
     },
     "SqNPfdxq": {
       "app_name": "Swiftfin",
@@ -7207,12 +7207,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-11-29"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7417,11 +7417,11 @@
     },
     "RXCX9hyK": {
       "app_name": "Grok Usage",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-27"
+      "last_modify": "2026-11-29"
     },
     "DQJN8q27": {
       "app_name": "Grove: Run &amp; Walk",
@@ -7706,12 +7706,12 @@
     },
     "eCSAAcQF": {
       "app_name": "Glimshelf",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-11-27"
+      "last_modify": "2026-11-29"
     },
     "ze5Bhrkc": {
       "app_name": "Burden: Purchase Check",
@@ -7941,11 +7941,11 @@
     },
     "bKFMMNju": {
       "app_name": "Sunwake: Sunrise Alarm Clock",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-15"
+      "last_modify": "2026-11-29"
     },
     "jTgRr8DT": {
       "app_name": "Comet Lanes: Beat Runner",
@@ -8278,11 +8278,11 @@
     },
     "aqwYxxbt": {
       "app_name": "AtlasTracker Beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-20"
+      "last_modify": "2026-11-29"
     },
     "vkFytBaz": {
       "app_name": "Lily Money",
