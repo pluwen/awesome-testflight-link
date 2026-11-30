@@ -8324,31 +8324,11 @@
       ],
       "last_modify": "2026-11-23"
     },
-    "HD9pr6eH": {
-      "app_name": "Phaneia",
-      "status": "Y",
-      "tables": [
-        "ios",
-        "ipados",
-        "macos"
-      ],
-      "last_modify": "2026-11-23"
-    },
     "qYCvQqRz": {
       "app_name": "Scoreboard Pickleball: Netola",
       "status": "Y",
       "tables": [
         "ios"
-      ],
-      "last_modify": "2026-11-23"
-    },
-    "DFBEKGJH": {
-      "app_name": "DuetFlow: Tasks for Two",
-      "status": "Y",
-      "tables": [
-        "ios",
-        "ipados",
-        "macos"
       ],
       "last_modify": "2026-11-23"
     },
