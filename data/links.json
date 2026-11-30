@@ -8399,6 +8399,14 @@
         "ios"
       ],
       "last_modify": "2026-11-30"
+    },
+    "PwKdBktx": {
+      "app_name": "Волна плеер",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-11-30"
     }
   }
 }
