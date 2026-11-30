@@ -8387,6 +8387,16 @@
         "ios"
       ],
       "last_modify": "2026-11-30"
+    },
+    "EKfReNMu": {
+      "app_name": "Plozz Player",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "tvos"
+      ],
+      "last_modify": "2026-11-30"
     }
   }
 }
