@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (287 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (288 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 287 apps are currently accepting new testers! Click the links to join._
+_✅ These 288 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -253,6 +253,7 @@ _✅ These 287 apps are currently accepting new testers! Click the links to join
 | Transition Journey | [https://testflight.apple.com/join/SPGZysjK](https://testflight.apple.com/join/SPGZysjK) | Y | 2026-05-08 |
 | Transport: Sydney Live | [https://testflight.apple.com/join/ZKZY7PKX](https://testflight.apple.com/join/ZKZY7PKX) | Y | 2026-11-03 |
 | Trello: Daily Task Tracker | [https://testflight.apple.com/join/cRWMcQsr](https://testflight.apple.com/join/cRWMcQsr) | Y | 2026-08-15 |
+| Trillion Week | [https://testflight.apple.com/join/YKV4wavM](https://testflight.apple.com/join/YKV4wavM) | Y | 2026-11-30 |
 | Twinkle&#39;s Little Worlds | [https://testflight.apple.com/join/zNtCKHUs](https://testflight.apple.com/join/zNtCKHUs) | Y | 2026-10-26 |
 | Twitch Beta | [https://testflight.apple.com/join/8vRKFAiY](https://testflight.apple.com/join/8vRKFAiY) | Y | 2026-07-10 |
 | Typeback: AI Reply Keyboard | [https://testflight.apple.com/join/PdAqK4ss](https://testflight.apple.com/join/PdAqK4ss) | Y | 2026-10-26 |
