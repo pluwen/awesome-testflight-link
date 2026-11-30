@@ -61,11 +61,11 @@
     },
     "WHIbsose": {
       "app_name": "Caffeine Utility",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-11-12"
+      "last_modify": "2026-11-30"
     },
     "Dm6lqUW7": {
       "app_name": "Shapr3D",
@@ -2069,11 +2069,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Office",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "LtgPLzrQ": {
       "app_name": "Microsoft OneDrive",
@@ -2581,11 +2581,11 @@
     },
     "Oktj0iKv": {
       "app_name": "ownCloud",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-01"
+      "last_modify": "2026-11-30"
     },
     "a4jRO20r": {
       "app_name": "Owto",
@@ -3366,12 +3366,12 @@
     },
     "7lt2tesn": {
       "app_name": "Spotify: Music and Podcasts",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "tvos"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-11-30"
     },
     "EeNKSIBZ": {
       "app_name": "SSRVPN",
@@ -4751,11 +4751,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -5785,11 +5785,11 @@
     },
     "TX83Mn7J": {
       "app_name": "知乎",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "0x2bROvq": {
       "app_name": "石头阅读",
@@ -5937,11 +5937,11 @@
     },
     "IOgbaxds": {
       "app_name": "酷狗概念版",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "Ioh7cC6o": {
       "app_name": "flomo浮墨",
@@ -6057,11 +6057,11 @@
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
@@ -6073,11 +6073,11 @@
     },
     "DdscKm1S": {
       "app_name": "酷狗概念版",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-06-10"
+      "last_modify": "2026-11-30"
     },
     "RDuRYxRE": {
       "app_name": "优酷视频HD",
@@ -6276,11 +6276,11 @@
     },
     "2oZuwSHJ": {
       "app_name": "Angel Live - tvOS",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "tvos"
       ],
-      "last_modify": "2026-11-23"
+      "last_modify": "2026-11-30"
     },
     "4GWAwNsU": {
       "app_name": "Focus – Productivity Timer",
@@ -6737,19 +6737,19 @@
     },
     "i6TcrR2L": {
       "app_name": "腾讯地图-AI路线规划,导航公交打车地铁出行",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-18"
+      "last_modify": "2026-11-30"
     },
     "N1MkckuA": {
       "app_name": "腾讯地图-AI路线规划,导航公交打车地铁出行",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-18"
+      "last_modify": "2026-11-30"
     },
     "nRiAaxNf": {
       "app_name": "翼支付",
@@ -6825,11 +6825,11 @@
     },
     "XkGKTA71": {
       "app_name": "小红书 – 世界杯直播",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "wAYQpuS6": {
       "app_name": "唱吧",
@@ -7207,12 +7207,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7406,14 +7406,6 @@
         "ios"
       ],
       "last_modify": "2026-08-24"
-    },
-    "S2gEF65P": {
-      "app_name": "Inventury",
-      "status": "D",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-10-30"
     },
     "RXCX9hyK": {
       "app_name": "Grok Usage",
@@ -7706,12 +7698,12 @@
     },
     "eCSAAcQF": {
       "app_name": "Glimshelf",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "ze5Bhrkc": {
       "app_name": "Burden: Purchase Check",
@@ -7984,11 +7976,11 @@
     },
     "uc2u5VXe": {
       "app_name": "Yap: Dictation &amp; Voice to Text",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-20"
+      "last_modify": "2026-11-30"
     },
     "mWfCau5D": {
       "app_name": "Larari",
@@ -8278,11 +8270,11 @@
     },
     "aqwYxxbt": {
       "app_name": "AtlasTracker Beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-11-30"
     },
     "vkFytBaz": {
       "app_name": "Lily Money",
