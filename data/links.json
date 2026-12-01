@@ -1509,11 +1509,11 @@
     },
     "rFLkfNSu": {
       "app_name": "Hadge",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-12-01"
     },
     "JUOB0hwr": {
       "app_name": "HandCash (BETA)",
@@ -3366,12 +3366,12 @@
     },
     "7lt2tesn": {
       "app_name": "Spotify: Music and Podcasts",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "tvos"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-01"
     },
     "EeNKSIBZ": {
       "app_name": "SSRVPN",
@@ -3671,11 +3671,11 @@
     },
     "tv9dt6po": {
       "app_name": "TrackMyTour",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-09"
+      "last_modify": "2026-12-01"
     },
     "7s1wL3HL": {
       "app_name": "Träning",
@@ -4295,11 +4295,11 @@
     },
     "KwboYTNt": {
       "app_name": "S1 Mufu",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-09"
+      "last_modify": "2026-12-01"
     },
     "7sus3M6q": {
       "app_name": "Newsbite",
@@ -4751,11 +4751,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-01"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -4799,11 +4799,11 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气 - 可视化天气 beta",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-13"
+      "last_modify": "2026-12-01"
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
@@ -5049,11 +5049,11 @@
     },
     "syX6IOJF": {
       "app_name": "Life360: Find Friends & Family beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-12-01"
     },
     "PxpSW79P": {
       "app_name": "Shadow PC beta",
@@ -5217,11 +5217,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-25"
+      "last_modify": "2026-12-01"
     },
     "lCeTuDKM": {
       "app_name": "Element Messenger",
@@ -5953,11 +5953,11 @@
     },
     "ZILJgZhU": {
       "app_name": "抖音",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-12-01"
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 海量热门短剧随心看",
@@ -6073,11 +6073,11 @@
     },
     "DdscKm1S": {
       "app_name": "酷狗概念版",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-01"
     },
     "RDuRYxRE": {
       "app_name": "优酷视频HD",
@@ -6737,19 +6737,19 @@
     },
     "i6TcrR2L": {
       "app_name": "腾讯地图-AI路线规划,导航公交打车地铁出行",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-01"
     },
     "N1MkckuA": {
       "app_name": "腾讯地图-AI路线规划,导航公交打车地铁出行",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-01"
     },
     "nRiAaxNf": {
       "app_name": "翼支付",
@@ -7345,11 +7345,11 @@
     },
     "5MqUeG59": {
       "app_name": "ShoutLine!",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-24"
+      "last_modify": "2026-12-01"
     },
     "DDPbpKf3": {
       "app_name": "UboPod",
@@ -8111,12 +8111,12 @@
     },
     "urXcQG8n": {
       "app_name": "Sudoku Mori: Daily Puzzles",
-      "status": "Y",
+      "status": "D",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-10-30"
+      "last_modify": "2026-12-01"
     },
     "CEW4P5cG": {
       "app_name": "陀螺對戰",
@@ -8270,11 +8270,11 @@
     },
     "aqwYxxbt": {
       "app_name": "AtlasTracker Beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-01"
     },
     "vkFytBaz": {
       "app_name": "Lily Money",
@@ -8334,11 +8334,11 @@
     },
     "yhx87DFX": {
       "app_name": "RingMeAwake",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-25"
+      "last_modify": "2026-12-01"
     },
     "Wm7SvvG9": {
       "app_name": "Blackbird Text",
