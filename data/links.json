@@ -8398,6 +8398,14 @@
         "ipados"
       ],
       "last_modify": "2026-12-01"
+    },
+    "p7stF6Rb": {
+      "app_name": "ClassDash Companion",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-01"
     }
   }
 }
