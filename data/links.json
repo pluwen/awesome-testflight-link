@@ -8389,6 +8389,15 @@
         "tvos"
       ],
       "last_modify": "2026-11-30"
+    },
+    "bzJ5zArj": {
+      "app_name": "PhotoVeil: Photo Privacy",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-01"
     }
   }
 }
