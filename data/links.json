@@ -8406,6 +8406,17 @@
         "ios"
       ],
       "last_modify": "2026-12-01"
+    },
+    "tn4ASKvt": {
+      "app_name": "Laterne Player",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos",
+        "tvos"
+      ],
+      "last_modify": "2026-12-02"
     }
   }
 }
