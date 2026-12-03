@@ -1050,7 +1050,7 @@ _⚠️ These 89 apps have reached their tester limit. Try checking back later._
 </details>
 
 <details >
-<summary><strong>Removed (9 apps)</strong> - Apps that have been removed from TestFlight</summary>
+<summary><strong>Removed (10 apps)</strong> - Apps that have been removed from TestFlight</summary>
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1062,6 +1062,7 @@ _⚠️ These 89 apps have reached their tester limit. Try checking back later._
 | Sheeping Around CCG | [https://testflight.apple.com/join/a4CATJ0K](https://testflight.apple.com/join/a4CATJ0K) | D | 2026-11-20 |
 | Sudoku Mori: Daily Puzzles | [https://testflight.apple.com/join/urXcQG8n](https://testflight.apple.com/join/urXcQG8n) | D | 2026-12-01 |
 | twoyi | [https://testflight.apple.com/join/Eh5fY7uB](https://testflight.apple.com/join/Eh5fY7uB) | D | 2026-11-20 |
+| Unknown | [https://testflight.apple.com/join/rHjEHXGw](https://testflight.apple.com/join/rHjEHXGw) | D | 2026-12-03 |
 | 程序员做饭指南 | [https://testflight.apple.com/join/976Esk4W](https://testflight.apple.com/join/976Esk4W) | D | 2026-11-17 |
 
 </details>
