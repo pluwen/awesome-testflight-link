@@ -1061,11 +1061,11 @@
     },
     "C1a3MRG4": {
       "app_name": "Facebook",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-05"
+      "last_modify": "2026-12-03"
     },
     "UqEC1ibq": {
       "app_name": "Facebook Light",
@@ -1077,11 +1077,11 @@
     },
     "njVWbUm0": {
       "app_name": "Facebook Messenger",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-27"
+      "last_modify": "2026-12-03"
     },
     "GFoIW08E": {
       "app_name": "faced.io",
@@ -1437,11 +1437,11 @@
     },
     "LPQmtkUs": {
       "app_name": "Google Chrome",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-21"
+      "last_modify": "2026-12-03"
     },
     "xajXBrHT": {
       "app_name": "Grape for GitHub",
@@ -3671,11 +3671,11 @@
     },
     "tv9dt6po": {
       "app_name": "TrackMyTour",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-03"
     },
     "7s1wL3HL": {
       "app_name": "Träning",
@@ -4751,11 +4751,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-03"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -5217,11 +5217,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-03"
     },
     "lCeTuDKM": {
       "app_name": "Element Messenger",
@@ -5953,11 +5953,11 @@
     },
     "ZILJgZhU": {
       "app_name": "抖音",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-03"
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 海量热门短剧随心看",
@@ -6073,11 +6073,11 @@
     },
     "DdscKm1S": {
       "app_name": "酷狗概念版",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-03"
     },
     "RDuRYxRE": {
       "app_name": "优酷视频HD",
@@ -6089,11 +6089,11 @@
     },
     "JfpY3pHe": {
       "app_name": "闲鱼",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2025-12-22"
+      "last_modify": "2026-12-03"
     },
     "u07lq6bj": {
       "app_name": "喜马拉雅FM",
@@ -6317,11 +6317,11 @@
     },
     "ER3hRBSz": {
       "app_name": "Thunderbird: Free Your Inbox",
-      "status": "F",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-21"
+      "last_modify": "2026-12-03"
     },
     "yXfSFBFp": {
       "app_name": "SwiftServer - Monitoring &amp; SSH",
@@ -6865,11 +6865,11 @@
     },
     "K28iQVlZ": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-27"
+      "last_modify": "2026-12-03"
     },
     "iT3Y716Q": {
       "app_name": "TikTok -Global Video Community",
@@ -6881,11 +6881,11 @@
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-12-03"
     },
     "SqNPfdxq": {
       "app_name": "Swiftfin",
@@ -7207,12 +7207,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-03"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7329,11 +7329,11 @@
     },
     "VNduyVTG": {
       "app_name": "OldOS 17",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-21"
+      "last_modify": "2026-12-03"
     },
     "yYr8c38A": {
       "app_name": "Merixa",
@@ -7518,14 +7518,6 @@
         "ios"
       ],
       "last_modify": "2026-11-25"
-    },
-    "52QAEXp5": {
-      "app_name": "Ferry : RSS Reader",
-      "status": "D",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-11-02"
     },
     "UH3Cfhds": {
       "app_name": "Headroom: Self-Hosted Music",
@@ -7849,12 +7841,12 @@
     },
     "ZCYJDb5z": {
       "app_name": "ZenMark",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios",
         "macos"
       ],
-      "last_modify": "2026-11-25"
+      "last_modify": "2026-12-03"
     },
     "rtB31QbP": {
       "app_name": "Jigwell: Private Tools",
@@ -7884,11 +7876,11 @@
     },
     "5JGCZpxt": {
       "app_name": "Anvil – Offline AI Assistant",
-      "status": "Y",
+      "status": "D",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-09"
+      "last_modify": "2026-12-03"
     },
     "CAtQ4vbE": {
       "app_name": "Grid Bot Trader",
