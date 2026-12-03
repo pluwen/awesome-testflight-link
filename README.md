@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (287 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (286 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 287 apps are currently accepting new testers! Click the links to join._
+_✅ These 286 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -37,7 +37,6 @@ _✅ These 287 apps are currently accepting new testers! Click the links to join
 | Airmail - Your Mail With You | [https://testflight.apple.com/join/wRiLlWPE](https://testflight.apple.com/join/wRiLlWPE) | Y | 2025-12-22 |
 | AliExpress - Shopping App beta | [https://testflight.apple.com/join/TFhYeUyJ](https://testflight.apple.com/join/TFhYeUyJ) | Y | 2026-06-14 |
 | AmazFaces | [https://testflight.apple.com/join/4hBEKHHg](https://testflight.apple.com/join/4hBEKHHg) | Y | 2025-12-22 |
-| Ampena | [https://testflight.apple.com/join/WTgT6CcY](https://testflight.apple.com/join/WTgT6CcY) | Y | 2026-11-19 |
 | Ampena | [https://testflight.apple.com/join/6jNjRJ9e](https://testflight.apple.com/join/6jNjRJ9e) | Y | 2026-11-25 |
 | Anvil – Offline AI Assistant | [https://testflight.apple.com/join/5JGCZpxt](https://testflight.apple.com/join/5JGCZpxt) | Y | 2026-10-09 |
 | AnyList | [https://testflight.apple.com/join/xwvLPc6o](https://testflight.apple.com/join/xwvLPc6o) | Y | 2025-12-22 |
