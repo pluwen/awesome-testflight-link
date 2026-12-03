@@ -8417,6 +8417,15 @@
         "tvos"
       ],
       "last_modify": "2026-12-02"
+    },
+    "X5nAmQea": {
+      "app_name": "NAS Filer",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-03"
     }
   }
 }
