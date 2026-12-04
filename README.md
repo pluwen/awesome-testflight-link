@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (289 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (290 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 289 apps are currently accepting new testers! Click the links to join._
+_✅ These 290 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -257,6 +257,7 @@ _✅ These 289 apps are currently accepting new testers! Click the links to join
 | TrainerRoad | [https://testflight.apple.com/join/XMVCGAOW](https://testflight.apple.com/join/XMVCGAOW) | Y | 2026-06-04 |
 | Transition Journey | [https://testflight.apple.com/join/SPGZysjK](https://testflight.apple.com/join/SPGZysjK) | Y | 2026-05-08 |
 | Transport: Sydney Live | [https://testflight.apple.com/join/ZKZY7PKX](https://testflight.apple.com/join/ZKZY7PKX) | Y | 2026-11-03 |
+| Travel Map &amp; Countries: Rutalo | [https://testflight.apple.com/join/jdvGFNCa](https://testflight.apple.com/join/jdvGFNCa) | Y | 2026-12-04 |
 | Trello: Daily Task Tracker | [https://testflight.apple.com/join/cRWMcQsr](https://testflight.apple.com/join/cRWMcQsr) | Y | 2026-08-15 |
 | Trillion Week | [https://testflight.apple.com/join/YKV4wavM](https://testflight.apple.com/join/YKV4wavM) | Y | 2026-11-30 |
 | Twinkle&#39;s Little Worlds | [https://testflight.apple.com/join/zNtCKHUs](https://testflight.apple.com/join/zNtCKHUs) | Y | 2026-10-26 |
