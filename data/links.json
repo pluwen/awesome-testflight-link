@@ -8443,6 +8443,15 @@
         "ios"
       ],
       "last_modify": "2026-12-04"
+    },
+    "bnXYWrVp": {
+      "app_name": "Plainer - Notes and Planning",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-04"
     }
   }
 }
