@@ -925,11 +925,11 @@
     },
     "gdE4pRzI": {
       "app_name": "Discord",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-04"
+      "last_modify": "2026-12-05"
     },
     "EOPEVoDA": {
       "app_name": "Documents by Readdle",
@@ -3839,11 +3839,11 @@
     },
     "60QsOvQ1": {
       "app_name": "uPic",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-13"
+      "last_modify": "2026-12-05"
     },
     "ofzlBtgu": {
       "app_name": "USA Jeans",
@@ -4799,11 +4799,11 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气 - 可视化天气 beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-05"
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
@@ -5217,11 +5217,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-05"
     },
     "lCeTuDKM": {
       "app_name": "Element Messenger",
@@ -5337,11 +5337,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-07-22"
+      "last_modify": "2026-12-05"
     },
     "VnGZhjsZ": {
       "app_name": "Ketro",
@@ -6276,11 +6276,11 @@
     },
     "2oZuwSHJ": {
       "app_name": "Angel Live - tvOS",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "tvos"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-05"
     },
     "4GWAwNsU": {
       "app_name": "Focus – Productivity Timer",
@@ -6341,11 +6341,11 @@
     },
     "MnsYnB0s": {
       "app_name": "TikTok -Global Video Community",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-04"
+      "last_modify": "2026-12-05"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账-无广告自动记账软件 &amp; 预算 &amp; 资产管理",
@@ -6777,11 +6777,11 @@
     },
     "KRAhRAMX": {
       "app_name": "比亚迪",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-06-04"
+      "last_modify": "2026-12-05"
     },
     "KUFpjlUl": {
       "app_name": "朴朴超市-30分钟快送",
@@ -7207,12 +7207,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-05"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7369,11 +7369,11 @@
     },
     "Nxfyd62y": {
       "app_name": "Folium",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-28"
+      "last_modify": "2026-12-05"
     },
     "vNCttFNB": {
       "app_name": "Overlay Expert",
@@ -7625,12 +7625,12 @@
     },
     "Dtc4ZCFu": {
       "app_name": "Accretion: The Vein",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-11-04"
+      "last_modify": "2026-12-05"
     },
     "YD6CKdCj": {
       "app_name": "Ralphy",
