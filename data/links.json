@@ -8487,6 +8487,14 @@
         "ipados"
       ],
       "last_modify": "2026-12-07"
+    },
+    "2qKzg8uq": {
+      "app_name": "Teleprompter Camera: Cuemark",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-07"
     }
   }
 }
