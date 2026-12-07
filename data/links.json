@@ -8452,6 +8452,14 @@
         "ipados"
       ],
       "last_modify": "2026-12-04"
+    },
+    "SPfPsPTt": {
+      "app_name": "Marionette VNC Screen Sharing",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-07"
     }
   }
 }
