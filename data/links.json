@@ -1325,11 +1325,11 @@
     },
     "vbfCKamq": {
       "app_name": "FRITZ!App WLAN",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-20"
+      "last_modify": "2026-12-07"
     },
     "bZIZeB4N": {
       "app_name": "Fugl",
@@ -2085,19 +2085,19 @@
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
-      "status": "F",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-11-08"
-    },
-    "yhIhAvjp": {
-      "app_name": "Microsoft SwiftKey Keyboard",
       "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-23"
+      "last_modify": "2026-12-07"
+    },
+    "yhIhAvjp": {
+      "app_name": "Microsoft SwiftKey Keyboard",
+      "status": "F",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-07"
     },
     "JSq3UkAz": {
       "app_name": "Microsoft To-Do",
@@ -5337,11 +5337,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-05"
+      "last_modify": "2026-12-07"
     },
     "VnGZhjsZ": {
       "app_name": "Ketro",
@@ -6001,11 +6001,11 @@
     },
     "d6MQLpKY": {
       "app_name": "希沃白板",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2025-12-22"
+      "last_modify": "2026-12-07"
     },
     "eD9uChwY": {
       "app_name": "IT之家",
@@ -6195,11 +6195,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-01-30"
+      "last_modify": "2026-12-07"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6341,11 +6341,11 @@
     },
     "MnsYnB0s": {
       "app_name": "TikTok -Global Video Community",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06"
+      "last_modify": "2026-12-07"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账-无广告自动记账软件 &amp; 预算 &amp; 资产管理",
@@ -6865,11 +6865,11 @@
     },
     "K28iQVlZ": {
       "app_name": "TikTok -Global Video Community",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-07"
     },
     "iT3Y716Q": {
       "app_name": "TikTok -Global Video Community",
@@ -7716,11 +7716,11 @@
     },
     "5yWqNvbx": {
       "app_name": "HLSDownloader",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06"
+      "last_modify": "2026-12-07"
     },
     "mcMmeWBb": {
       "app_name": "Loopily: ADHD Routine Timer",
