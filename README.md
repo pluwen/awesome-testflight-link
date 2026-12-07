@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (288 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (289 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 288 apps are currently accepting new testers! Click the links to join._
+_✅ These 289 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -212,6 +212,7 @@ _✅ These 288 apps are currently accepting new testers! Click the links to join
 | RainViewer: Live Weather Radar | [https://testflight.apple.com/join/OZ1B4sTS](https://testflight.apple.com/join/OZ1B4sTS) | Y | 2026-08-30 |
 | ReadStreak | [https://testflight.apple.com/join/5heMqF9p](https://testflight.apple.com/join/5heMqF9p) | Y | 2026-11-09 |
 | Readwise Reader beta | [https://testflight.apple.com/join/NSeQo22d](https://testflight.apple.com/join/NSeQo22d) | Y | 2025-12-22 |
+| Remote Desktop: Mac &amp; Mouse | [https://testflight.apple.com/join/FypNSuCY](https://testflight.apple.com/join/FypNSuCY) | Y | 2026-12-07 |
 | RepLytics | [https://testflight.apple.com/join/ReeDUsGp](https://testflight.apple.com/join/ReeDUsGp) | Y | 2026-04-21 |
 | Revolut - Radically Better | [https://testflight.apple.com/join/oqrinjQB](https://testflight.apple.com/join/oqrinjQB) | Y | 2025-12-22 |
 | Reword Game | [https://testflight.apple.com/join/7B6CMRnZ](https://testflight.apple.com/join/7B6CMRnZ) | Y | 2026-08-24 |
@@ -1077,9 +1078,9 @@ _⚠️ These 95 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (35 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (36 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 35 apps are currently accepting new testers! Click the links to join._
+_✅ These 36 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1111,6 +1112,7 @@ _✅ These 35 apps are currently accepting new testers! Click the links to join.
 | PhotoVeil: Photo Privacy | [https://testflight.apple.com/join/bzJ5zArj](https://testflight.apple.com/join/bzJ5zArj) | Y | 2026-12-01 |
 | Plainer - Notes and Planning | [https://testflight.apple.com/join/bnXYWrVp](https://testflight.apple.com/join/bnXYWrVp) | Y | 2026-12-04 |
 | Plozz Player | [https://testflight.apple.com/join/EKfReNMu](https://testflight.apple.com/join/EKfReNMu) | Y | 2026-11-30 |
+| Remote Desktop: Mac &amp; Mouse | [https://testflight.apple.com/join/FypNSuCY](https://testflight.apple.com/join/FypNSuCY) | Y | 2026-12-07 |
 | Spohad | [https://testflight.apple.com/join/TBxWaPBr](https://testflight.apple.com/join/TBxWaPBr) | Y | 2026-10-14 |
 | SproutFlow | [https://testflight.apple.com/join/A8rz3EMa](https://testflight.apple.com/join/A8rz3EMa) | Y | 2026-12-04 |
 | Starlight VPN | [https://testflight.apple.com/join/VfQwnC67](https://testflight.apple.com/join/VfQwnC67) | Y | 2026-08-03 |
@@ -1172,9 +1174,9 @@ _⚠️ These 7 apps have reached their tester limit. Try checking back later._
 ## macOS App List
 
 <details open>
-<summary><strong>Available (21 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (22 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 21 apps are currently accepting new testers! Click the links to join._
+_✅ These 22 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1195,6 +1197,7 @@ _✅ These 21 apps are currently accepting new testers! Click the links to join.
 | Monal - XMPP Chatting | [https://testflight.apple.com/join/tGH2m5vf](https://testflight.apple.com/join/tGH2m5vf) | Y | 2025-12-22 |
 | Nexus Shell | [https://testflight.apple.com/join/y1F6h3wR](https://testflight.apple.com/join/y1F6h3wR) | Y | 2026-11-08 |
 | NPMusic | [https://testflight.apple.com/join/BzeDCYX4](https://testflight.apple.com/join/BzeDCYX4) | Y | 2026-08-31 |
+| Remote Desktop: Mac &amp; Mouse | [https://testflight.apple.com/join/FypNSuCY](https://testflight.apple.com/join/FypNSuCY) | Y | 2026-12-07 |
 | Salam | [https://testflight.apple.com/join/IjXpQtAo](https://testflight.apple.com/join/IjXpQtAo) | Y | 2026-03-20 |
 | Screen Mirror and Control | [https://testflight.apple.com/join/zlnbGVKx](https://testflight.apple.com/join/zlnbGVKx) | Y | 2026-04-02 |
 | Starlight VPN | [https://testflight.apple.com/join/VfQwnC67](https://testflight.apple.com/join/VfQwnC67) | Y | 2026-08-03 |

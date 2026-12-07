@@ -8468,6 +8468,16 @@
         "ios"
       ],
       "last_modify": "2026-12-07"
+    },
+    "FypNSuCY": {
+      "app_name": "Remote Desktop: Mac &amp; Mouse",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "last_modify": "2026-12-07"
     }
   }
 }
