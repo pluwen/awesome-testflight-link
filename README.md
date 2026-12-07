@@ -197,7 +197,7 @@ _✅ These 292 apps are currently accepting new testers! Click the links to join
 | Pigeon | [https://testflight.apple.com/join/fQQrtZMS](https://testflight.apple.com/join/fQQrtZMS) | Y | 2026-10-11 |
 | Pingroom | [https://testflight.apple.com/join/UW186HBe](https://testflight.apple.com/join/UW186HBe) | Y | 2026-06-23 |
 | Pladomus | [https://testflight.apple.com/join/rWyGT7nt](https://testflight.apple.com/join/rWyGT7nt) | Y | 2026-11-23 |
-| Plainer - Notes and Planning | [https://testflight.apple.com/join/bnXYWrVp](https://testflight.apple.com/join/bnXYWrVp) | Y | 2026-12-04 |
+| Plainer - Notes and Planning | [https://testflight.apple.com/join/bnXYWrVp](https://testflight.apple.com/join/bnXYWrVp) | Y | 2026-12-07 |
 | Plant Identifier & Care | [https://testflight.apple.com/join/vYqAc3Lf](https://testflight.apple.com/join/vYqAc3Lf) | Y | 2026-10-24 |
 | Plate: Food Diary | [https://testflight.apple.com/join/yvqYQcWq](https://testflight.apple.com/join/yvqYQcWq) | Y | 2026-10-26 |
 | Plozz Player | [https://testflight.apple.com/join/EKfReNMu](https://testflight.apple.com/join/EKfReNMu) | Y | 2026-11-30 |
@@ -1114,7 +1114,7 @@ _✅ These 37 apps are currently accepting new testers! Click the links to join.
 | Pal Again | [https://testflight.apple.com/join/C3nYXZ7W](https://testflight.apple.com/join/C3nYXZ7W) | Y | 2026-12-07 |
 | PCalc | [https://testflight.apple.com/join/qCCdSLT1](https://testflight.apple.com/join/qCCdSLT1) | Y | 2026-11-10 |
 | PhotoVeil: Photo Privacy | [https://testflight.apple.com/join/bzJ5zArj](https://testflight.apple.com/join/bzJ5zArj) | Y | 2026-12-01 |
-| Plainer - Notes and Planning | [https://testflight.apple.com/join/bnXYWrVp](https://testflight.apple.com/join/bnXYWrVp) | Y | 2026-12-04 |
+| Plainer - Notes and Planning | [https://testflight.apple.com/join/bnXYWrVp](https://testflight.apple.com/join/bnXYWrVp) | Y | 2026-12-07 |
 | Plozz Player | [https://testflight.apple.com/join/EKfReNMu](https://testflight.apple.com/join/EKfReNMu) | Y | 2026-11-30 |
 | Remote Desktop: Mac &amp; Mouse | [https://testflight.apple.com/join/FypNSuCY](https://testflight.apple.com/join/FypNSuCY) | Y | 2026-12-07 |
 | Spohad | [https://testflight.apple.com/join/TBxWaPBr](https://testflight.apple.com/join/TBxWaPBr) | Y | 2026-10-14 |
