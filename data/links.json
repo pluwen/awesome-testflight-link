@@ -8478,6 +8478,15 @@
         "macos"
       ],
       "last_modify": "2026-12-07"
+    },
+    "C3nYXZ7W": {
+      "app_name": "Pal Again",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-07"
     }
   }
 }
