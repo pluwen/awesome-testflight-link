@@ -2,12 +2,12 @@
   "_links": {
     "kpKtyijY": {
       "app_name": "Dark Noise",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "macos",
         "ios"
       ],
-      "last_modify": "2026-09-19"
+      "last_modify": "2026-12-08"
     },
     "yQNmMRwB": {
       "app_name": "Ride Wait Times",
@@ -2085,11 +2085,11 @@
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-07"
+      "last_modify": "2026-12-08"
     },
     "yhIhAvjp": {
       "app_name": "Microsoft SwiftKey Keyboard",
@@ -2854,11 +2854,11 @@
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-25"
+      "last_modify": "2026-12-08"
     },
     "rMvVgTFC": {
       "app_name": "R.I.D.E",
@@ -4375,11 +4375,11 @@
     },
     "8BOPXsGz": {
       "app_name": "Steam iOS beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-14"
+      "last_modify": "2026-12-08"
     },
     "sY14cetk": {
       "app_name": "Trackpet",
@@ -5049,11 +5049,11 @@
     },
     "syX6IOJF": {
       "app_name": "Life360: Find Friends & Family beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-08"
     },
     "PxpSW79P": {
       "app_name": "Shadow PC beta",
@@ -5217,11 +5217,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06"
+      "last_modify": "2026-12-08"
     },
     "lCeTuDKM": {
       "app_name": "Element Messenger",
@@ -5337,11 +5337,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-07"
+      "last_modify": "2026-12-08"
     },
     "VnGZhjsZ": {
       "app_name": "Ketro",
@@ -5937,11 +5937,11 @@
     },
     "IOgbaxds": {
       "app_name": "酷狗概念版",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-08"
     },
     "Ioh7cC6o": {
       "app_name": "flomo浮墨",
@@ -5953,19 +5953,19 @@
     },
     "ZILJgZhU": {
       "app_name": "抖音",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-08"
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 海量热门短剧随心看",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-14"
+      "last_modify": "2026-12-08"
     },
     "mAE3jS7i": {
       "app_name": "豆包",
@@ -6057,11 +6057,11 @@
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-08"
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
@@ -6073,11 +6073,11 @@
     },
     "DdscKm1S": {
       "app_name": "酷狗概念版",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-08"
     },
     "RDuRYxRE": {
       "app_name": "优酷视频HD",
@@ -6089,11 +6089,11 @@
     },
     "JfpY3pHe": {
       "app_name": "闲鱼",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-08"
     },
     "u07lq6bj": {
       "app_name": "喜马拉雅FM",
@@ -6195,11 +6195,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-07"
+      "last_modify": "2026-12-08"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6801,11 +6801,11 @@
     },
     "sx61JrRC": {
       "app_name": "抖音",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-12-08"
     },
     "e86oEq6r": {
       "app_name": "微泰动态",
@@ -6857,19 +6857,19 @@
     },
     "YyuuJcC6": {
       "app_name": "Todo清单 - 跨平台待办事项与番茄钟",
+      "status": "N",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-08"
+    },
+    "K28iQVlZ": {
+      "app_name": "TikTok -Global Video Community",
       "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-06-04"
-    },
-    "K28iQVlZ": {
-      "app_name": "TikTok -Global Video Community",
-      "status": "F",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-12-07"
+      "last_modify": "2026-12-08"
     },
     "iT3Y716Q": {
       "app_name": "TikTok -Global Video Community",
@@ -7062,11 +7062,11 @@
     },
     "93p77fVF": {
       "app_name": "Chronicle",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-07-07"
+      "last_modify": "2026-12-08"
     },
     "3NYaY11c": {
       "app_name": "OpenDisplay",
@@ -7716,11 +7716,11 @@
     },
     "5yWqNvbx": {
       "app_name": "HLSDownloader",
-      "status": "F",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-07"
+      "last_modify": "2026-12-08"
     },
     "mcMmeWBb": {
       "app_name": "Loopily: ADHD Routine Timer",
@@ -8490,11 +8490,11 @@
     },
     "2qKzg8uq": {
       "app_name": "Teleprompter Camera: Cuemark",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-07"
+      "last_modify": "2026-12-08"
     },
     "mT7v6a2F": {
       "app_name": "Counterstack: Stack &amp; Survive",
