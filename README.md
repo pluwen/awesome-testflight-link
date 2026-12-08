@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (287 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (288 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 287 apps are currently accepting new testers! Click the links to join._
+_✅ These 288 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -239,6 +239,7 @@ _✅ These 287 apps are currently accepting new testers! Click the links to join
 | SproutFlow | [https://testflight.apple.com/join/A8rz3EMa](https://testflight.apple.com/join/A8rz3EMa) | Y | 2026-12-04 |
 | Starlight VPN | [https://testflight.apple.com/join/VfQwnC67](https://testflight.apple.com/join/VfQwnC67) | Y | 2026-08-03 |
 | StarPlayrX | [https://testflight.apple.com/join/Ecz0xXvf](https://testflight.apple.com/join/Ecz0xXvf) | Y | 2026-11-07 |
+| StudyPing | [https://testflight.apple.com/join/sqQXVz8d](https://testflight.apple.com/join/sqQXVz8d) | Y | 2026-12-08 |
 | SweeLOL | [https://testflight.apple.com/join/FT9n1ncG](https://testflight.apple.com/join/FT9n1ncG) | Y | 2026-03-07 |
 | Swiftfin | [https://testflight.apple.com/join/SqNPfdxq](https://testflight.apple.com/join/SqNPfdxq) | Y | 2026-06-04 |
 | Tailscale | [https://testflight.apple.com/join/tLcYLZJV](https://testflight.apple.com/join/tLcYLZJV) | Y | 2026-11-13 |
