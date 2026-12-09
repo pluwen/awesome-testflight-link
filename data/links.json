@@ -8528,6 +8528,14 @@
         "tvos"
       ],
       "last_modify": "2026-12-09"
+    },
+    "FK6MhuBV": {
+      "app_name": "Baggo All-in-One Shopping List",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-09"
     }
   }
 }

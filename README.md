@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (295 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (296 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 295 apps are currently accepting new testers! Click the links to join._
+_✅ These 296 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -41,6 +41,7 @@ _✅ These 295 apps are currently accepting new testers! Click the links to join
 | AnyList | [https://testflight.apple.com/join/xwvLPc6o](https://testflight.apple.com/join/xwvLPc6o) | Y | 2025-12-22 |
 | AURIGA: Chariot Racing | [https://testflight.apple.com/join/2vZxD2HX](https://testflight.apple.com/join/2vZxD2HX) | Y | 2026-11-27 |
 | Avec: Best way to write emails | [https://testflight.apple.com/join/3JR2HxjZ](https://testflight.apple.com/join/3JR2HxjZ) | Y | 2026-08-25 |
+| Baggo All-in-One Shopping List | [https://testflight.apple.com/join/FK6MhuBV](https://testflight.apple.com/join/FK6MhuBV) | Y | 2026-12-09 |
 | Ballista | [https://testflight.apple.com/join/ctFQwm3w](https://testflight.apple.com/join/ctFQwm3w) | Y | 2026-08-24 |
 | BidBloom | [https://testflight.apple.com/join/wkgFgnUu](https://testflight.apple.com/join/wkgFgnUu) | Y | 2026-08-24 |
 | BITNA 빛나 | [https://testflight.apple.com/join/zgHcm9wz](https://testflight.apple.com/join/zgHcm9wz) | Y | 2026-11-16 |
