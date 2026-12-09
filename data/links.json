@@ -2854,11 +2854,11 @@
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-09"
     },
     "rMvVgTFC": {
       "app_name": "R.I.D.E",
@@ -4471,11 +4471,11 @@
     },
     "gPYINGCJ": {
       "app_name": "Keka",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-20"
+      "last_modify": "2026-12-09"
     },
     "66c1wW8y": {
       "app_name": "Mammoth: for Mastodon",
@@ -5049,11 +5049,11 @@
     },
     "syX6IOJF": {
       "app_name": "Life360: Find Friends & Family beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-09"
     },
     "PxpSW79P": {
       "app_name": "Shadow PC beta",
@@ -5185,11 +5185,11 @@
     },
     "eO265vw7": {
       "app_name": "Grindr - Gay Dating & Chat",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-25"
+      "last_modify": "2026-12-09"
     },
     "2NZLBFyb": {
       "app_name": "Monzo Bank - Mobile Banking",
@@ -5921,11 +5921,11 @@
     },
     "R5FNGUl3": {
       "app_name": "QQ beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-11"
+      "last_modify": "2026-12-09"
     },
     "6cnKUyZ8": {
       "app_name": "酷狗音乐",
@@ -6049,11 +6049,11 @@
     },
     "Hm0miNz8": {
       "app_name": "抖音",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-12-09"
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
@@ -6065,11 +6065,11 @@
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-28"
+      "last_modify": "2026-12-09"
     },
     "DdscKm1S": {
       "app_name": "酷狗概念版",
@@ -6089,11 +6089,11 @@
     },
     "JfpY3pHe": {
       "app_name": "闲鱼",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-09"
     },
     "u07lq6bj": {
       "app_name": "喜马拉雅FM",
@@ -6163,11 +6163,11 @@
     },
     "wUz8czx3": {
       "app_name": "豆包输入法",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-20"
+      "last_modify": "2026-12-09"
     },
     "wA5dBeFr": {
       "app_name": "喵滴-强大Markdown编辑器、笔记本、日记、待办",
@@ -6195,11 +6195,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-09"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6317,11 +6317,11 @@
     },
     "ER3hRBSz": {
       "app_name": "Thunderbird: Free Your Inbox",
-      "status": "N",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-09"
     },
     "yXfSFBFp": {
       "app_name": "SwiftServer - Monitoring &amp; SSH",
@@ -6341,11 +6341,11 @@
     },
     "MnsYnB0s": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-07"
+      "last_modify": "2026-12-09"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账-无广告自动记账软件 &amp; 预算 &amp; 资产管理",
@@ -6881,11 +6881,11 @@
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06"
+      "last_modify": "2026-12-09"
     },
     "SqNPfdxq": {
       "app_name": "Swiftfin",
@@ -7812,7 +7812,7 @@
     },
     "jTWDHuZE": {
       "app_name": "Yattee",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados",
@@ -7820,7 +7820,7 @@
         "tvos",
         "visionos"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-12-09"
     },
     "P2WqdUYS": {
       "app_name": "Oxbit",
