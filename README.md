@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (297 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (298 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 297 apps are currently accepting new testers! Click the links to join._
+_✅ These 298 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -225,6 +225,7 @@ _✅ These 297 apps are currently accepting new testers! Click the links to join
 | Scripture Gems | [https://testflight.apple.com/join/Hc6VXpGF](https://testflight.apple.com/join/Hc6VXpGF) | Y | 2026-09-30 |
 | SHARE NOW (car2go & DriveNow) | [https://testflight.apple.com/join/1SsBDNCj](https://testflight.apple.com/join/1SsBDNCj) | Y | 2025-12-22 |
 | Shepherd: Vibe from Anywhere | [https://testflight.apple.com/join/NS9arDwn](https://testflight.apple.com/join/NS9arDwn) | Y | 2026-12-09 |
+| ShowShark: Stream Your Media | [https://testflight.apple.com/join/HxeHFyWX](https://testflight.apple.com/join/HxeHFyWX) | Y | 2026-12-09 |
 | Signal - Private Messenger | [https://testflight.apple.com/join/8FHtd1Jq](https://testflight.apple.com/join/8FHtd1Jq) | Y | 2026-11-24 |
 | Skeypr App | [https://testflight.apple.com/join/SKef9a7B](https://testflight.apple.com/join/SKef9a7B) | Y | 2026-09-15 |
 | Slack | [https://testflight.apple.com/join/QE3kgqJ2](https://testflight.apple.com/join/QE3kgqJ2) | Y | 2025-12-22 |
@@ -1260,15 +1261,16 @@ _⚠️ These 6 apps have reached their tester limit. Try checking back later._
 ## tvOS App List
 
 <details open>
-<summary><strong>Available (8 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (9 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 8 apps are currently accepting new testers! Click the links to join._
+_✅ These 9 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
 | CoreView for IP Cameras | [https://testflight.apple.com/join/dkujmNW6](https://testflight.apple.com/join/dkujmNW6) | Y | 2026-12-09 |
 | Laterne Player | [https://testflight.apple.com/join/tn4ASKvt](https://testflight.apple.com/join/tn4ASKvt) | Y | 2026-12-02 |
 | Plozz Player | [https://testflight.apple.com/join/EKfReNMu](https://testflight.apple.com/join/EKfReNMu) | Y | 2026-11-30 |
+| ShowShark: Stream Your Media | [https://testflight.apple.com/join/HxeHFyWX](https://testflight.apple.com/join/HxeHFyWX) | Y | 2026-12-09 |
 | Tailscale | [https://testflight.apple.com/join/tLcYLZJV](https://testflight.apple.com/join/tLcYLZJV) | Y | 2026-11-13 |
 | UniFi Protect | [https://testflight.apple.com/join/EkFJsGvX](https://testflight.apple.com/join/EkFJsGvX) | Y | 2025-12-22 |
 | zilazila | [https://testflight.apple.com/join/32EqU7Sw](https://testflight.apple.com/join/32EqU7Sw) | Y | 2026-01-30 |

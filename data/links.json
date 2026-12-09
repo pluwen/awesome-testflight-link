@@ -8544,6 +8544,15 @@
         "ios"
       ],
       "last_modify": "2026-12-09"
+    },
+    "HxeHFyWX": {
+      "app_name": "ShowShark: Stream Your Media",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "tvos"
+      ],
+      "last_modify": "2026-12-09"
     }
   }
 }
