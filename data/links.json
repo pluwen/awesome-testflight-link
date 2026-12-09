@@ -8519,6 +8519,15 @@
         "ios"
       ],
       "last_modify": "2026-12-09"
+    },
+    "dkujmNW6": {
+      "app_name": "CoreView for IP Cameras",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "tvos"
+      ],
+      "last_modify": "2026-12-09"
     }
   }
 }
