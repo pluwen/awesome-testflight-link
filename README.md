@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (305 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (306 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 305 apps are currently accepting new testers! Click the links to join._
+_✅ These 306 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ _✅ These 305 apps are currently accepting new testers! Click the links to join
 | Baggo All-in-One Shopping List | [https://testflight.apple.com/join/FK6MhuBV](https://testflight.apple.com/join/FK6MhuBV) | Y | 2026-12-09 |
 | Ballista | [https://testflight.apple.com/join/ctFQwm3w](https://testflight.apple.com/join/ctFQwm3w) | Y | 2026-08-24 |
 | BidBloom | [https://testflight.apple.com/join/wkgFgnUu](https://testflight.apple.com/join/wkgFgnUu) | Y | 2026-08-24 |
+| BitMatch: Verified Offload | [https://testflight.apple.com/join/eYvCADyn](https://testflight.apple.com/join/eYvCADyn) | Y | 2026-12-10 |
 | BITNA 빛나 | [https://testflight.apple.com/join/zgHcm9wz](https://testflight.apple.com/join/zgHcm9wz) | Y | 2026-11-16 |
 | Bonvo.Ski - 3D Ski &amp; Snowboard | [https://testflight.apple.com/join/t1xT7SXk](https://testflight.apple.com/join/t1xT7SXk) | Y | 2026-11-27 |
 | Booklook | [https://testflight.apple.com/join/PY8GMkKa](https://testflight.apple.com/join/PY8GMkKa) | Y | 2026-09-17 |
@@ -1087,12 +1088,13 @@ _⚠️ These 85 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (38 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (39 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 38 apps are currently accepting new testers! Click the links to join._
+_✅ These 39 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
+| BitMatch: Verified Offload | [https://testflight.apple.com/join/eYvCADyn](https://testflight.apple.com/join/eYvCADyn) | Y | 2026-12-10 |
 | BITNA 빛나 | [https://testflight.apple.com/join/zgHcm9wz](https://testflight.apple.com/join/zgHcm9wz) | Y | 2026-11-16 |
 | Bravo Ledger | [https://testflight.apple.com/join/cUyuGdb9](https://testflight.apple.com/join/cUyuGdb9) | Y | 2026-10-26 |
 | Burden: Purchase Check | [https://testflight.apple.com/join/ze5Bhrkc](https://testflight.apple.com/join/ze5Bhrkc) | Y | 2026-09-09 |

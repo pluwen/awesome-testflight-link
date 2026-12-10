@@ -8553,6 +8553,15 @@
         "tvos"
       ],
       "last_modify": "2026-12-09"
+    },
+    "eYvCADyn": {
+      "app_name": "BitMatch: Verified Offload",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-10"
     }
   }
 }
