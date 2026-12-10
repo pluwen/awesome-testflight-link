@@ -925,11 +925,11 @@
     },
     "gdE4pRzI": {
       "app_name": "Discord",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-05"
+      "last_modify": "2026-12-10"
     },
     "EOPEVoDA": {
       "app_name": "Documents by Readdle",
@@ -4471,11 +4471,11 @@
     },
     "gPYINGCJ": {
       "app_name": "Keka",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-10"
     },
     "66c1wW8y": {
       "app_name": "Mammoth: for Mastodon",
@@ -4799,19 +4799,19 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气 - 可视化天气 beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-05"
+      "last_modify": "2026-12-10"
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-12-10"
     },
     "lNC9vsQM": {
       "app_name": "Icon Simulator beta",
@@ -4895,11 +4895,11 @@
     },
     "9JaSzwSN": {
       "app_name": "腾讯视频HD",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-25"
+      "last_modify": "2026-12-10"
     },
     "mFlnyMv3": {
       "app_name": "UTM Remote Virtual Machines",
@@ -5185,11 +5185,11 @@
     },
     "eO265vw7": {
       "app_name": "Grindr - Gay Dating & Chat",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-10"
     },
     "2NZLBFyb": {
       "app_name": "Monzo Bank - Mobile Banking",
@@ -5217,11 +5217,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-10"
     },
     "lCeTuDKM": {
       "app_name": "Element Messenger",
@@ -5921,11 +5921,11 @@
     },
     "R5FNGUl3": {
       "app_name": "QQ beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-10"
     },
     "6cnKUyZ8": {
       "app_name": "酷狗音乐",
@@ -5953,11 +5953,11 @@
     },
     "ZILJgZhU": {
       "app_name": "抖音",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-10"
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 海量热门短剧随心看",
@@ -6049,11 +6049,11 @@
     },
     "Hm0miNz8": {
       "app_name": "抖音",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-10"
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
@@ -6065,11 +6065,11 @@
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-10"
     },
     "DdscKm1S": {
       "app_name": "酷狗概念版",
@@ -6089,11 +6089,11 @@
     },
     "JfpY3pHe": {
       "app_name": "闲鱼",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-10"
     },
     "u07lq6bj": {
       "app_name": "喜马拉雅FM",
@@ -6163,19 +6163,19 @@
     },
     "wUz8czx3": {
       "app_name": "豆包输入法",
-      "status": "Y",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-12-09"
-    },
-    "wA5dBeFr": {
-      "app_name": "喵滴-强大Markdown编辑器、笔记本、日记、待办",
       "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-10"
+      "last_modify": "2026-12-10"
+    },
+    "wA5dBeFr": {
+      "app_name": "喵滴-强大Markdown编辑器、笔记本、日记、待办",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-10"
     },
     "T1JruCw4": {
       "app_name": "SpotiCar",
@@ -6195,11 +6195,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-10"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6801,11 +6801,11 @@
     },
     "sx61JrRC": {
       "app_name": "抖音",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-10"
     },
     "e86oEq6r": {
       "app_name": "微泰动态",
@@ -6873,11 +6873,11 @@
     },
     "iT3Y716Q": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-18"
+      "last_modify": "2026-12-10"
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
@@ -7353,11 +7353,11 @@
     },
     "DDPbpKf3": {
       "app_name": "UboPod",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-24"
+      "last_modify": "2026-12-10"
     },
     "H64JQUBc": {
       "app_name": "EVibes",
@@ -7505,11 +7505,11 @@
     },
     "27Ers3Td": {
       "app_name": "Spektra IPTV Player",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-09"
+      "last_modify": "2026-12-10"
     },
     "QEGVeTvn": {
       "app_name": "Cerebri",
@@ -8220,13 +8220,13 @@
     },
     "zgHcm9wz": {
       "app_name": "BITNA 빛나",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios",
         "ipados",
         "macos"
       ],
-      "last_modify": "2026-11-16"
+      "last_modify": "2026-12-10"
     },
     "e7S1TqA1": {
       "app_name": "Headphone Control – ANC &amp; EQ",
@@ -8254,11 +8254,11 @@
     },
     "aqwYxxbt": {
       "app_name": "AtlasTracker Beta",
-      "status": "F",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-10"
     },
     "vkFytBaz": {
       "app_name": "Lily Money",
