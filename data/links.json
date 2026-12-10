@@ -8570,6 +8570,14 @@
         "ios"
       ],
       "last_modify": "2026-12-10"
+    },
+    "SDPuZ4bP": {
+      "app_name": "FisherGuy: Fishing Spots",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-10"
     }
   }
 }
