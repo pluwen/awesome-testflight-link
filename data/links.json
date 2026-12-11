@@ -8587,6 +8587,14 @@
         "ipados"
       ],
       "last_modify": "2026-12-11"
+    },
+    "UQegEyx3": {
+      "app_name": "Fellowbranch",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-11"
     }
   }
 }
