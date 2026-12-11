@@ -8578,6 +8578,15 @@
         "ios"
       ],
       "last_modify": "2026-12-10"
+    },
+    "AHvpt3Fr": {
+      "app_name": "PodLocal",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-11"
     }
   }
 }
