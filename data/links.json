@@ -8603,6 +8603,16 @@
         "ios"
       ],
       "last_modify": "2026-12-11"
+    },
+    "Qd2AJdbe": {
+      "app_name": "Zenith of Empires: RTS",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "last_modify": "2026-12-13"
     }
   }
 }
