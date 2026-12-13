@@ -8621,6 +8621,15 @@
         "ios"
       ],
       "last_modify": "2026-12-13"
+    },
+    "5wKMdDAQ": {
+      "app_name": "AuditionAlly",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-13"
     }
   }
 }
