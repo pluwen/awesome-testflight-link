@@ -5,6 +5,11 @@ on:
     - cron: '0 3 * * *'
   workflow_dispatch:
 
+# 与 add_link.yml 等写库 workflow 共用同一并发组，避免并发 push 冲突
+concurrency:
+  group: repo-data-update
+  cancel-in-progress: false
+
 jobs:
   main:
     runs-on: ubuntu-latest

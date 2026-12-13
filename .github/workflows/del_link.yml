@@ -7,6 +7,11 @@ on:
         description: 'TestFlight 公共测试的完整链接或链接 ID'
         required: true
 
+# 与 add_link.yml 等写库 workflow 共用同一并发组，避免并发 push 冲突
+concurrency:
+  group: repo-data-update
+  cancel-in-progress: false
+
 jobs:
   main:
     runs-on: ubuntu-latest

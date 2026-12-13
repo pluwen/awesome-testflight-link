@@ -11,6 +11,12 @@ on:
         required: true
         default: ''
 
+# 所有写 links.json/README.md 并 push 到 main 的 workflow 共用同一并发组，
+# 串行排队执行，避免并发 push 互相冲突（fetch first rejected）
+concurrency:
+  group: repo-data-update
+  cancel-in-progress: false
+
 jobs:
   main:
     runs-on: ubuntu-latest
