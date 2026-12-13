@@ -925,11 +925,11 @@
     },
     "gdE4pRzI": {
       "app_name": "Discord",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "EOPEVoDA": {
       "app_name": "Documents by Readdle",
@@ -1077,11 +1077,11 @@
     },
     "njVWbUm0": {
       "app_name": "Facebook Messenger",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "GFoIW08E": {
       "app_name": "faced.io",
@@ -4807,11 +4807,11 @@
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10"
+      "last_modify": "2026-12-13"
     },
     "lNC9vsQM": {
       "app_name": "Icon Simulator beta",
@@ -5913,11 +5913,11 @@
     },
     "2LslNUOW": {
       "app_name": "Weibo intl. beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-24"
+      "last_modify": "2026-12-13"
     },
     "R5FNGUl3": {
       "app_name": "QQ beta",
@@ -6025,11 +6025,11 @@
     },
     "iSTXkF4K": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "dTUO1uyt": {
       "app_name": "番茄小说 - 热门短剧全本小说电子书阅读器",
@@ -6057,11 +6057,11 @@
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
@@ -6195,11 +6195,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10"
+      "last_modify": "2026-12-13"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6383,12 +6383,12 @@
     },
     "q6gm0qgr": {
       "app_name": "VLC media player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "64yNbkhM": {
       "app_name": "Studious: Focus Timer",
@@ -6558,11 +6558,11 @@
     },
     "406CXlN8": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "m2kxP5cw": {
       "app_name": "Notion AI",
@@ -7062,11 +7062,11 @@
     },
     "93p77fVF": {
       "app_name": "Chronicle",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-13"
     },
     "3NYaY11c": {
       "app_name": "OpenDisplay",
@@ -7096,11 +7096,11 @@
     },
     "MJYg86PA": {
       "app_name": "WhoWhom",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-07-20"
+      "last_modify": "2026-12-13"
     },
     "JEh4zC5W": {
       "app_name": "Aeyo",
@@ -7207,12 +7207,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-05"
+      "last_modify": "2026-12-13"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7505,11 +7505,11 @@
     },
     "27Ers3Td": {
       "app_name": "Spektra IPTV Player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "QEGVeTvn": {
       "app_name": "Cerebri",
@@ -7625,12 +7625,12 @@
     },
     "Dtc4ZCFu": {
       "app_name": "Accretion: The Vein",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "YD6CKdCj": {
       "app_name": "Ralphy",
@@ -7833,11 +7833,11 @@
     },
     "xcNYxzp1": {
       "app_name": "Life Metro",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06"
+      "last_modify": "2026-12-13"
     },
     "ZCYJDb5z": {
       "app_name": "ZenMark",
@@ -8195,12 +8195,12 @@
     },
     "QrKBvj5S": {
       "app_name": "Mons: SSH &amp; Agent Terminal",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-11-12"
+      "last_modify": "2026-12-13"
     },
     "PQxKkGn8": {
       "app_name": "DuoPoint",
