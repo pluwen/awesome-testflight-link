@@ -8613,6 +8613,14 @@
         "macos"
       ],
       "last_modify": "2026-12-13"
+    },
+    "qcRtTQSq": {
+      "app_name": "AC Site Journal",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-13"
     }
   }
 }
