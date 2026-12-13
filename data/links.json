@@ -8630,6 +8630,14 @@
         "ipados"
       ],
       "last_modify": "2026-12-13"
+    },
+    "gwYy6GNr": {
+      "app_name": "Rize: Daily Skill Missions",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-13"
     }
   }
 }
