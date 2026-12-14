@@ -2,12 +2,12 @@
   "_links": {
     "kpKtyijY": {
       "app_name": "Dark Noise",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos",
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-14"
     },
     "yQNmMRwB": {
       "app_name": "Ride Wait Times",
@@ -885,11 +885,11 @@
     },
     "gdE4pRzI": {
       "app_name": "Discord",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-14"
     },
     "EOPEVoDA": {
       "app_name": "Documents by Readdle",
@@ -1429,11 +1429,11 @@
     },
     "v29eXz9t": {
       "app_name": "Grocery-Smart Grocery List",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-15"
+      "last_modify": "2026-12-14"
     },
     "5k0dF9zs": {
       "app_name": "GROM - Get Rid of Minions",
@@ -2029,11 +2029,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Office",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-14"
     },
     "LtgPLzrQ": {
       "app_name": "Microsoft OneDrive",
@@ -2790,11 +2790,11 @@
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-14"
     },
     "rMvVgTFC": {
       "app_name": "R.I.D.E",
@@ -3839,11 +3839,11 @@
     },
     "l72L1OK3": {
       "app_name": "waipu.tv",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-12-14"
     },
     "wx9CLYdl": {
       "app_name": "Wall am I",
@@ -4703,11 +4703,11 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气 - 可视化天气 beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-14"
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
@@ -4775,11 +4775,11 @@
     },
     "pLmKZJKw": {
       "app_name": "TikTok",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-30"
+      "last_modify": "2026-12-14"
     },
     "1KDD1Gqr": {
       "app_name": "Peerlist",
@@ -4873,11 +4873,11 @@
     },
     "QkU4VS1s": {
       "app_name": "Microsoft Outlook",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-14"
     },
     "o85e2EHN": {
       "app_name": "Voqab - Vocabulary Training App",
@@ -5121,11 +5121,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-14"
     },
     "lCeTuDKM": {
       "app_name": "Element Messenger",
@@ -5233,11 +5233,11 @@
     },
     "89c3PPBD": {
       "app_name": "WeChat Beta",
-      "status": "N",
+      "status": "D",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-13"
+      "last_modify": "2026-12-14"
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
@@ -5817,11 +5817,11 @@
     },
     "2LslNUOW": {
       "app_name": "Weibo intl. beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-14"
     },
     "R5FNGUl3": {
       "app_name": "QQ beta",
@@ -6245,11 +6245,11 @@
     },
     "MnsYnB0s": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-14"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账-无广告自动记账软件 &amp; 预算 &amp; 资产管理",
@@ -6777,19 +6777,19 @@
     },
     "iT3Y716Q": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-14"
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-14"
     },
     "SqNPfdxq": {
       "app_name": "Swiftfin",
@@ -6991,20 +6991,20 @@
     },
     "EGSsGRn7": {
       "app_name": "CoMaps",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-11-17"
+      "last_modify": "2026-12-14"
     },
     "MJYg86PA": {
       "app_name": "WhoWhom",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-14"
     },
     "JEh4zC5W": {
       "app_name": "Aeyo",
@@ -7111,12 +7111,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-14"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7409,11 +7409,11 @@
     },
     "27Ers3Td": {
       "app_name": "Spektra IPTV Player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-14"
     },
     "QEGVeTvn": {
       "app_name": "Cerebri",
@@ -7737,20 +7737,20 @@
     },
     "xcNYxzp1": {
       "app_name": "Life Metro",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-14"
     },
     "ZCYJDb5z": {
       "app_name": "ZenMark",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios",
         "macos"
       ],
-      "last_modify": "2026-12-06"
+      "last_modify": "2026-12-14"
     },
     "rtB31QbP": {
       "app_name": "Jigwell: Private Tools",
