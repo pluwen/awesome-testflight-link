@@ -339,14 +339,6 @@
       ],
       "last_modify": "2026-08-13"
     },
-    "QXCgM6bu": {
-      "app_name": "Balance Ethereum Wallet",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
     "h4FdKDMN": {
       "app_name": "BalloonPopp-AR",
       "status": "N",
@@ -477,14 +469,6 @@
     },
     "sEhTauWo": {
       "app_name": "Blox Defense",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "8KtgcwC6": {
-      "app_name": "BlueWallet-Bitcoin wallet",
       "status": "N",
       "tables": [
         "ios"
@@ -693,30 +677,6 @@
     },
     "LiFkmauz": {
       "app_name": "Cloud Baby Monitor",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "WNoEZnby": {
-      "app_name": "Coinsafe Testnet Beta",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "jltUDv6i": {
-      "app_name": "Coinstack App",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "GolUdK05": {
-      "app_name": "ColdCrypto",
       "status": "N",
       "tables": [
         "ios"
@@ -2211,14 +2171,6 @@
       ],
       "last_modify": "2026-08-13"
     },
-    "VUvMtXzG": {
-      "app_name": "Musicoin",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
     "7yLzN5td": {
       "app_name": "Musixmatch Lyrics Finder",
       "status": "N",
@@ -2325,14 +2277,6 @@
     },
     "Axzxh79q": {
       "app_name": "Nimian Legends : Vandgels",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "GtYCStfi": {
-      "app_name": "NixWallet",
       "status": "N",
       "tables": [
         "ios"
@@ -2781,14 +2725,6 @@
     },
     "2Z6pGpNN": {
       "app_name": "Pulsr",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "ljT6fD34": {
-      "app_name": "Pungo Wallet",
       "status": "N",
       "tables": [
         "ios"
@@ -3621,24 +3557,8 @@
       ],
       "last_modify": "2026-08-13"
     },
-    "lZN7Ovt4": {
-      "app_name": "tippin wallet",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
     "7o1Q4Q8p": {
       "app_name": "To Dot",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "Rkh83mtc": {
-      "app_name": "Torus.wallet",
       "status": "N",
       "tables": [
         "ios"
@@ -3799,14 +3719,6 @@
     },
     "Z4GkEGfR": {
       "app_name": "Unionistas CF",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "7Kvdt0E9": {
-      "app_name": "UniversalCoin",
       "status": "N",
       "tables": [
         "ios"
@@ -4191,14 +4103,6 @@
     },
     "ZKkTYBsm": {
       "app_name": "Zakop-unofficial Wykop app",
-      "status": "N",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-08-13"
-    },
-    "P32C380R": {
-      "app_name": "Zap - Lightning Wallet",
       "status": "N",
       "tables": [
         "ios"
