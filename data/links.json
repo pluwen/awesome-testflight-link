@@ -8566,6 +8566,23 @@
         "ios"
       ],
       "last_modify": "2026-12-14"
+    },
+    "B1sKJk24": {
+      "app_name": "Sumi: Graph-based Outline Note",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-14"
+    },
+    "AmYFvFmE": {
+      "app_name": "Mornin: Heavy Sleeper Alarm",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-14"
     }
   }
 }
