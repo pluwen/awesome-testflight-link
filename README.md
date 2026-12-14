@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (304 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (306 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 304 apps are currently accepting new testers! Click the links to join._
+_✅ These 306 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -67,6 +67,7 @@ _✅ These 304 apps are currently accepting new testers! Click the links to join
 | Collabora Office | [https://testflight.apple.com/join/TEnBWi68](https://testflight.apple.com/join/TEnBWi68) | Y | 2025-12-22 |
 | CoMaps | [https://testflight.apple.com/join/EGSsGRn7](https://testflight.apple.com/join/EGSsGRn7) | Y | 2026-11-17 |
 | Comet Lanes: Beat Runner | [https://testflight.apple.com/join/jTgRr8DT](https://testflight.apple.com/join/jTgRr8DT) | Y | 2026-10-16 |
+| Conflux - Video Player | [https://testflight.apple.com/join/6TM1SKUH](https://testflight.apple.com/join/6TM1SKUH) | Y | 2026-12-14 |
 | CoreView for IP Cameras | [https://testflight.apple.com/join/dkujmNW6](https://testflight.apple.com/join/dkujmNW6) | Y | 2026-12-09 |
 | Counterstack: Stack &amp; Survive | [https://testflight.apple.com/join/mT7v6a2F](https://testflight.apple.com/join/mT7v6a2F) | Y | 2026-12-07 |
 | Cs Music Player | [https://testflight.apple.com/join/dU2r1pkq](https://testflight.apple.com/join/dU2r1pkq) | Y | 2026-11-05 |
@@ -196,6 +197,7 @@ _✅ These 304 apps are currently accepting new testers! Click the links to join
 | Parcel - Delivery Tracking | [https://testflight.apple.com/join/fMeg6C4A](https://testflight.apple.com/join/fMeg6C4A) | Y | 2025-12-22 |
 | PCalc | [https://testflight.apple.com/join/qCCdSLT1](https://testflight.apple.com/join/qCCdSLT1) | Y | 2026-11-10 |
 | PDF Viewer Pro by PSPDFKit | [https://testflight.apple.com/join/6IMUtZ8n](https://testflight.apple.com/join/6IMUtZ8n) | Y | 2026-05-06 |
+| Pebble Sphere | [https://testflight.apple.com/join/7fg4Bj4z](https://testflight.apple.com/join/7fg4Bj4z) | Y | 2026-12-14 |
 | Perfect Landing Big Nail | [https://testflight.apple.com/join/v6qcnW3j](https://testflight.apple.com/join/v6qcnW3j) | Y | 2026-12-09 |
 | PhotoVeil: Photo Privacy | [https://testflight.apple.com/join/bzJ5zArj](https://testflight.apple.com/join/bzJ5zArj) | Y | 2026-12-01 |
 | Pigeon | [https://testflight.apple.com/join/fQQrtZMS](https://testflight.apple.com/join/fQQrtZMS) | Y | 2026-10-11 |
