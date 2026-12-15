@@ -8583,6 +8583,14 @@
         "ios"
       ],
       "last_modify": "2026-12-14"
+    },
+    "cdR5CRSN": {
+      "app_name": "UpStats: Level Up Your Life",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-15"
     }
   }
 }
