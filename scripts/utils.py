@@ -70,10 +70,12 @@ def parse_platforms_from_string(s: str) -> list:
 def extract_app_name(html: str) -> str:
     app_name_search = APP_NAME_PATTERN.search(html)
     app_name_ch_search = APP_NAME_CH_PATTERN.search(html)
+    # 标题里的 & 等字符在 HTML 源码中是实体（&amp;），存储前必须还原为真实字符；
+    # README 生成阶段由 escape_markdown_table_cell 统一转义，这里保持裸字符。
     if app_name_search:
-        return app_name_search.group(1)
+        return html_lib.unescape(app_name_search.group(1)).strip()
     if app_name_ch_search:
-        return app_name_ch_search.group(1)
+        return html_lib.unescape(app_name_ch_search.group(1)).strip()
     return ""
 
 
