@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (319 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (320 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 319 apps are currently accepting new testers! Click the links to join._
+_✅ These 320 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -292,6 +292,7 @@ _✅ These 319 apps are currently accepting new testers! Click the links to join
 | UpStats: Level Up Your Life | [https://testflight.apple.com/join/cdR5CRSN](https://testflight.apple.com/join/cdR5CRSN) | Y | 2026-12-15 |
 | Vardum Private Messaging | [https://testflight.apple.com/join/Aqay7XH2](https://testflight.apple.com/join/Aqay7XH2) | Y | 2026-10-30 |
 | VeSync | [https://testflight.apple.com/join/fJBKUFNX](https://testflight.apple.com/join/fJBKUFNX) | Y | 2026-02-02 |
+| Vik: Podcast Player | [https://testflight.apple.com/join/9uRBnNNj](https://testflight.apple.com/join/9uRBnNNj) | Y | 2026-12-15 |
 | VLC media player | [https://testflight.apple.com/join/q6gm0qgr](https://testflight.apple.com/join/q6gm0qgr) | Y | 2026-12-13 |
 | waipu.tv | [https://testflight.apple.com/join/l72L1OK3](https://testflight.apple.com/join/l72L1OK3) | Y | 2026-12-14 |
 | WatchAmp for Plex | [https://testflight.apple.com/join/vrehhvsY](https://testflight.apple.com/join/vrehhvsY) | Y | 2026-07-07 |
