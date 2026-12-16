@@ -8618,6 +8618,14 @@
         "ipados"
       ],
       "last_modify": "2026-12-15"
+    },
+    "Y4hrJJrt": {
+      "app_name": "StarBlocker",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-16"
     }
   }
 }

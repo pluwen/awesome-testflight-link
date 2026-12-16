@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (315 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (316 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 315 apps are currently accepting new testers! Click the links to join._
+_✅ These 316 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -255,6 +255,7 @@ _✅ These 315 apps are currently accepting new testers! Click the links to join
 | Spohad | [https://testflight.apple.com/join/TBxWaPBr](https://testflight.apple.com/join/TBxWaPBr) | Y | 2026-10-14 |
 | SpotiCar | [https://testflight.apple.com/join/T1JruCw4](https://testflight.apple.com/join/T1JruCw4) | Y | 2026-01-30 |
 | SproutFlow | [https://testflight.apple.com/join/A8rz3EMa](https://testflight.apple.com/join/A8rz3EMa) | Y | 2026-12-04 |
+| StarBlocker | [https://testflight.apple.com/join/Y4hrJJrt](https://testflight.apple.com/join/Y4hrJJrt) | Y | 2026-12-16 |
 | Starlight VPN | [https://testflight.apple.com/join/VfQwnC67](https://testflight.apple.com/join/VfQwnC67) | Y | 2026-08-03 |
 | StarPlayrX | [https://testflight.apple.com/join/Ecz0xXvf](https://testflight.apple.com/join/Ecz0xXvf) | Y | 2026-11-07 |
 | StudyPing | [https://testflight.apple.com/join/sqQXVz8d](https://testflight.apple.com/join/sqQXVz8d) | Y | 2026-12-08 |
