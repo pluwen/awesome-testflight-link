@@ -1021,11 +1021,11 @@
     },
     "C1a3MRG4": {
       "app_name": "Facebook",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-16"
     },
     "UqEC1ibq": {
       "app_name": "Facebook Light",
@@ -1397,11 +1397,11 @@
     },
     "LPQmtkUs": {
       "app_name": "Google Chrome",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06"
+      "last_modify": "2026-12-16"
     },
     "xajXBrHT": {
       "app_name": "Grape for GitHub",
@@ -4215,11 +4215,11 @@
     },
     "YSo8aVCS": {
       "app_name": "Notion",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-14"
+      "last_modify": "2026-12-16"
     },
     "ky5bRwMY": {
       "app_name": "Chanyan",
@@ -4647,11 +4647,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-16"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -5489,11 +5489,11 @@
     },
     "pm1jk978": {
       "app_name": "iCost记账-快速简洁好用的记账理财助手&记账软件",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-16"
     },
     "ONuHkBRv": {
       "app_name": "Maxthon Cloud Web Browser",
@@ -5809,11 +5809,11 @@
     },
     "2LslNUOW": {
       "app_name": "Weibo intl. beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-16"
     },
     "R5FNGUl3": {
       "app_name": "QQ beta",
@@ -6172,11 +6172,11 @@
     },
     "2oZuwSHJ": {
       "app_name": "Angel Live - tvOS",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "tvos"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-16"
     },
     "4GWAwNsU": {
       "app_name": "Focus – Productivity Timer",
@@ -6777,11 +6777,11 @@
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-16"
     },
     "SqNPfdxq": {
       "app_name": "Swiftfin",
@@ -6983,12 +6983,12 @@
     },
     "EGSsGRn7": {
       "app_name": "CoMaps",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-16"
     },
     "MJYg86PA": {
       "app_name": "WhoWhom",
@@ -7729,11 +7729,11 @@
     },
     "xcNYxzp1": {
       "app_name": "Life Metro",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-16"
     },
     "ZCYJDb5z": {
       "app_name": "ZenMark",
