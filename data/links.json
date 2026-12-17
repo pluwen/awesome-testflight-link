@@ -8661,6 +8661,14 @@
         "ipados"
       ],
       "last_modify": "2026-12-17"
+    },
+    "1n9kXZhE": {
+      "app_name": "PhaseX – Interval Timer",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-17"
     }
   }
 }

@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (318 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (319 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 318 apps are currently accepting new testers! Click the links to join._
+_✅ These 319 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -203,6 +203,7 @@ _✅ These 318 apps are currently accepting new testers! Click the links to join
 | PDF Viewer Pro by PSPDFKit | [https://testflight.apple.com/join/6IMUtZ8n](https://testflight.apple.com/join/6IMUtZ8n) | Y | 2026-05-06 |
 | Pebble Sphere | [https://testflight.apple.com/join/7fg4Bj4z](https://testflight.apple.com/join/7fg4Bj4z) | Y | 2026-12-14 |
 | Perfect Landing Big Nail | [https://testflight.apple.com/join/v6qcnW3j](https://testflight.apple.com/join/v6qcnW3j) | Y | 2026-12-09 |
+| PhaseX – Interval Timer | [https://testflight.apple.com/join/1n9kXZhE](https://testflight.apple.com/join/1n9kXZhE) | Y | 2026-12-17 |
 | PhotoVeil: Photo Privacy | [https://testflight.apple.com/join/bzJ5zArj](https://testflight.apple.com/join/bzJ5zArj) | Y | 2026-12-01 |
 | Pigeon | [https://testflight.apple.com/join/fQQrtZMS](https://testflight.apple.com/join/fQQrtZMS) | Y | 2026-10-11 |
 | Pingroom | [https://testflight.apple.com/join/UW186HBe](https://testflight.apple.com/join/UW186HBe) | Y | 2026-06-23 |
