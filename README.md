@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (316 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (317 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 316 apps are currently accepting new testers! Click the links to join._
+_✅ These 317 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -107,6 +107,7 @@ _✅ These 316 apps are currently accepting new testers! Click the links to join
 | Flashcards Quiz Maker: Retaino | [https://testflight.apple.com/join/gj7fRE5C](https://testflight.apple.com/join/gj7fRE5C) | Y | 2026-12-15 |
 | Folium | [https://testflight.apple.com/join/Nxfyd62y](https://testflight.apple.com/join/Nxfyd62y) | Y | 2026-12-06 |
 | FotMob Live Soccer Scores | [https://testflight.apple.com/join/zEAwGlrV](https://testflight.apple.com/join/zEAwGlrV) | Y | 2025-12-22 |
+| FPS Booster: PC & Ping Fix | [https://testflight.apple.com/join/kz5X9XqX](https://testflight.apple.com/join/kz5X9XqX) | Y | 2026-12-17 |
 | FRITZ!App Fon | [https://testflight.apple.com/join/SGGCxyRp](https://testflight.apple.com/join/SGGCxyRp) | Y | 2025-12-22 |
 | FRITZ!App Smart Home | [https://testflight.apple.com/join/kzVJhIg1](https://testflight.apple.com/join/kzVJhIg1) | Y | 2025-12-22 |
 | Gaming for Peace-GAP | [https://testflight.apple.com/join/tJu81Sch](https://testflight.apple.com/join/tJu81Sch) | Y | 2026-11-26 |
