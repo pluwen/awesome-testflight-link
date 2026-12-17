@@ -885,11 +885,11 @@
     },
     "gdE4pRzI": {
       "app_name": "Discord",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-17"
     },
     "EOPEVoDA": {
       "app_name": "Documents by Readdle",
@@ -1021,11 +1021,11 @@
     },
     "C1a3MRG4": {
       "app_name": "Facebook",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-17"
     },
     "UqEC1ibq": {
       "app_name": "Facebook Light",
@@ -1277,11 +1277,11 @@
     },
     "Zl2czQO2": {
       "app_name": "FRITZ!App TV",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-13"
+      "last_modify": "2026-12-17"
     },
     "vbfCKamq": {
       "app_name": "FRITZ!App WLAN",
@@ -2085,11 +2085,11 @@
     },
     "lsd9mugy": {
       "app_name": "Mixing Station",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-27"
+      "last_modify": "2026-12-17"
     },
     "wpAW2GRx": {
       "app_name": "Mixtapes: Music Player",
@@ -5081,11 +5081,11 @@
     },
     "eO265vw7": {
       "app_name": "Grindr - Gay Dating & Chat",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10"
+      "last_modify": "2026-12-17"
     },
     "2NZLBFyb": {
       "app_name": "Monzo Bank - Mobile Banking",
@@ -5921,11 +5921,11 @@
     },
     "iSTXkF4K": {
       "app_name": "微信输入法",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-17"
     },
     "dTUO1uyt": {
       "app_name": "番茄小说 - 热门短剧全本小说电子书阅读器",
@@ -5961,11 +5961,11 @@
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10"
+      "last_modify": "2026-12-17"
     },
     "DdscKm1S": {
       "app_name": "酷狗概念版",
@@ -6091,11 +6091,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-17"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6454,11 +6454,11 @@
     },
     "406CXlN8": {
       "app_name": "微信输入法",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-17"
     },
     "m2kxP5cw": {
       "app_name": "Notion AI",
@@ -6737,11 +6737,11 @@
     },
     "KP16A3Nz": {
       "app_name": "云闪付-银行业统一移动支付App",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-06-04"
+      "last_modify": "2026-12-17"
     },
     "A0Dru9VV": {
       "app_name": "Ulysses: Writing App",
@@ -6777,11 +6777,11 @@
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-17"
     },
     "SqNPfdxq": {
       "app_name": "Swiftfin",
@@ -6983,12 +6983,12 @@
     },
     "EGSsGRn7": {
       "app_name": "CoMaps",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-17"
     },
     "MJYg86PA": {
       "app_name": "WhoWhom",
@@ -7103,12 +7103,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-17"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7729,11 +7729,11 @@
     },
     "xcNYxzp1": {
       "app_name": "Life Metro",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-17"
     },
     "ZCYJDb5z": {
       "app_name": "ZenMark",
