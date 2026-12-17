@@ -8635,6 +8635,15 @@
         "ipados"
       ],
       "last_modify": "2026-12-17"
+    },
+    "9eE1sG7X": {
+      "app_name": "Row Counter: Skeino Knitting",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-17"
     }
   }
 }

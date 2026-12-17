@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (315 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (316 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 315 apps are currently accepting new testers! Click the links to join._
+_✅ These 316 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -233,6 +233,7 @@ _✅ These 315 apps are currently accepting new testers! Click the links to join
 | Reword Game | [https://testflight.apple.com/join/7B6CMRnZ](https://testflight.apple.com/join/7B6CMRnZ) | Y | 2026-08-24 |
 | Rize: Daily Skill Missions | [https://testflight.apple.com/join/gwYy6GNr](https://testflight.apple.com/join/gwYy6GNr) | Y | 2026-12-13 |
 | RocketChat | [https://testflight.apple.com/join/3gcYeoMr](https://testflight.apple.com/join/3gcYeoMr) | Y | 2025-12-22 |
+| Row Counter: Skeino Knitting | [https://testflight.apple.com/join/9eE1sG7X](https://testflight.apple.com/join/9eE1sG7X) | Y | 2026-12-17 |
 | Ruuvi Station | [https://testflight.apple.com/join/loHFrEV1](https://testflight.apple.com/join/loHFrEV1) | Y | 2025-12-22 |
 | S1 Mufu | [https://testflight.apple.com/join/KwboYTNt](https://testflight.apple.com/join/KwboYTNt) | Y | 2026-12-01 |
 | Salam | [https://testflight.apple.com/join/IjXpQtAo](https://testflight.apple.com/join/IjXpQtAo) | Y | 2026-03-20 |
@@ -1096,9 +1097,9 @@ _⚠️ These 94 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (43 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (44 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 43 apps are currently accepting new testers! Click the links to join._
+_✅ These 44 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1134,6 +1135,7 @@ _✅ These 43 apps are currently accepting new testers! Click the links to join.
 | Plozz Player | [https://testflight.apple.com/join/EKfReNMu](https://testflight.apple.com/join/EKfReNMu) | Y | 2026-11-30 |
 | PodLocal | [https://testflight.apple.com/join/AHvpt3Fr](https://testflight.apple.com/join/AHvpt3Fr) | Y | 2026-12-11 |
 | Remote Desktop: Mac & Mouse | [https://testflight.apple.com/join/FypNSuCY](https://testflight.apple.com/join/FypNSuCY) | Y | 2026-12-07 |
+| Row Counter: Skeino Knitting | [https://testflight.apple.com/join/9eE1sG7X](https://testflight.apple.com/join/9eE1sG7X) | Y | 2026-12-17 |
 | Spohad | [https://testflight.apple.com/join/TBxWaPBr](https://testflight.apple.com/join/TBxWaPBr) | Y | 2026-10-14 |
 | SproutFlow | [https://testflight.apple.com/join/A8rz3EMa](https://testflight.apple.com/join/A8rz3EMa) | Y | 2026-12-04 |
 | Starlight VPN | [https://testflight.apple.com/join/VfQwnC67](https://testflight.apple.com/join/VfQwnC67) | Y | 2026-08-03 |
