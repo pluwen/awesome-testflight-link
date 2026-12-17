@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (314 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (315 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 314 apps are currently accepting new testers! Click the links to join._
+_✅ These 315 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -265,6 +265,7 @@ _✅ These 314 apps are currently accepting new testers! Click the links to join
 | Tailscale | [https://testflight.apple.com/join/tLcYLZJV](https://testflight.apple.com/join/tLcYLZJV) | Y | 2026-11-13 |
 | Tally • Quick Counter | [https://testflight.apple.com/join/zbUiqcxg](https://testflight.apple.com/join/zbUiqcxg) | Y | 2026-06-04 |
 | Tapproval | [https://testflight.apple.com/join/dW1tYBQG](https://testflight.apple.com/join/dW1tYBQG) | Y | 2026-09-28 |
+| Tattoo Stencil Maker: Printer | [https://testflight.apple.com/join/nAVu1vj4](https://testflight.apple.com/join/nAVu1vj4) | Y | 2026-12-17 |
 | Termius – SSH client | [https://testflight.apple.com/join/MnuClabg](https://testflight.apple.com/join/MnuClabg) | Y | 2026-09-16 |
 | The New York Times | [https://testflight.apple.com/join/gfiSREAr](https://testflight.apple.com/join/gfiSREAr) | Y | 2025-12-22 |
 | The Thorn Crown: Tower Defense | [https://testflight.apple.com/join/EddzMBp6](https://testflight.apple.com/join/EddzMBp6) | Y | 2026-10-30 |
@@ -1095,9 +1096,9 @@ _⚠️ These 94 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (42 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (43 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 42 apps are currently accepting new testers! Click the links to join._
+_✅ These 43 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1137,6 +1138,7 @@ _✅ These 42 apps are currently accepting new testers! Click the links to join.
 | SproutFlow | [https://testflight.apple.com/join/A8rz3EMa](https://testflight.apple.com/join/A8rz3EMa) | Y | 2026-12-04 |
 | Starlight VPN | [https://testflight.apple.com/join/VfQwnC67](https://testflight.apple.com/join/VfQwnC67) | Y | 2026-08-03 |
 | Sumi: Graph-based Outline Note | [https://testflight.apple.com/join/B1sKJk24](https://testflight.apple.com/join/B1sKJk24) | Y | 2026-12-14 |
+| Tattoo Stencil Maker: Printer | [https://testflight.apple.com/join/nAVu1vj4](https://testflight.apple.com/join/nAVu1vj4) | Y | 2026-12-17 |
 | The Thorn Crown: Tower Defense | [https://testflight.apple.com/join/EddzMBp6](https://testflight.apple.com/join/EddzMBp6) | Y | 2026-10-30 |
 | VeSync | [https://testflight.apple.com/join/fJBKUFNX](https://testflight.apple.com/join/fJBKUFNX) | Y | 2026-02-02 |
 | VLC media player | [https://testflight.apple.com/join/q6gm0qgr](https://testflight.apple.com/join/q6gm0qgr) | Y | 2026-12-13 |
