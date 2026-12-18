@@ -2,12 +2,12 @@
   "_links": {
     "kpKtyijY": {
       "app_name": "Dark Noise",
-      "status": "F",
+      "status": "N",
       "tables": [
         "macos",
         "ios"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-18"
     },
     "yQNmMRwB": {
       "app_name": "Ride Wait Times",
@@ -1397,11 +1397,11 @@
     },
     "LPQmtkUs": {
       "app_name": "Google Chrome",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-18"
     },
     "xajXBrHT": {
       "app_name": "Grape for GitHub",
@@ -2085,11 +2085,11 @@
     },
     "lsd9mugy": {
       "app_name": "Mixing Station",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-17"
+      "last_modify": "2026-12-18"
     },
     "wpAW2GRx": {
       "app_name": "Mixtapes: Music Player",
@@ -3535,11 +3535,11 @@
     },
     "ACkjB1Xh": {
       "app_name": "Time for Coffee!",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-13"
+      "last_modify": "2026-12-18"
     },
     "8NvVXGgp": {
       "app_name": "Time:Calc",
@@ -4647,11 +4647,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-18"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -4865,11 +4865,11 @@
     },
     "QkU4VS1s": {
       "app_name": "Microsoft Outlook",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-18"
     },
     "o85e2EHN": {
       "app_name": "Voqab - Vocabulary Training App",
@@ -5081,11 +5081,11 @@
     },
     "eO265vw7": {
       "app_name": "Grindr - Gay Dating & Chat",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-17"
+      "last_modify": "2026-12-18"
     },
     "2NZLBFyb": {
       "app_name": "Monzo Bank - Mobile Banking",
@@ -5233,11 +5233,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-18"
     },
     "VnGZhjsZ": {
       "app_name": "Ketro",
@@ -5782,14 +5782,6 @@
         "ios"
       ],
       "last_modify": "2026-08-13"
-    },
-    "976Esk4W": {
-      "app_name": "程序员做饭指南",
-      "status": "D",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-11-17"
     },
     "PUlWiCNO": {
       "app_name": "熊猫吃短信 - 垃圾短信过滤 beta",
@@ -6983,12 +6975,12 @@
     },
     "EGSsGRn7": {
       "app_name": "CoMaps",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-17"
+      "last_modify": "2026-12-18"
     },
     "MJYg86PA": {
       "app_name": "WhoWhom",
@@ -7617,14 +7609,6 @@
         "ios"
       ],
       "last_modify": "2026-12-08"
-    },
-    "mcMmeWBb": {
-      "app_name": "Loopily: ADHD Routine Timer",
-      "status": "D",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-11-17"
     },
     "PY8GMkKa": {
       "app_name": "Booklook",
@@ -8553,11 +8537,11 @@
     },
     "7fg4Bj4z": {
       "app_name": "Pebble Sphere",
-      "status": "Y",
+      "status": "D",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-18"
     },
     "B1sKJk24": {
       "app_name": "Sumi: Graph-based Outline Note",
