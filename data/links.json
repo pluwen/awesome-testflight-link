@@ -621,11 +621,11 @@
     },
     "E7AnyPlA": {
       "app_name": "Cheatsheet",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-21"
     },
     "K120Muoy": {
       "app_name": "Chirp for",
@@ -1149,11 +1149,11 @@
     },
     "JdsubPZs": {
       "app_name": "Firefox Beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29"
+      "last_modify": "2026-12-21"
     },
     "dH8lkFZi": {
       "app_name": "Firefox Focus",
@@ -3060,14 +3060,6 @@
       ],
       "last_modify": "2026-08-13"
     },
-    "a4CATJ0K": {
-      "app_name": "Sheeping Around CCG",
-      "status": "D",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-11-20"
-    },
     "4nss4sdk": {
       "app_name": "Shu - Magic File Viewer beta",
       "status": "N",
@@ -3463,11 +3455,11 @@
     },
     "u6iogfd0": {
       "app_name": "Telegram Messenger",
-      "status": "N",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-12"
+      "last_modify": "2026-12-21"
     },
     "LQ2GXZag": {
       "app_name": "TelePlus",
@@ -5129,11 +5121,11 @@
     },
     "jOahtut6": {
       "app_name": "MSN (Start)",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2026-12-21"
     },
     "rG93mFo8": {
       "app_name": "Clipchamp Dev",
@@ -5233,11 +5225,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2026-12-21"
     },
     "VnGZhjsZ": {
       "app_name": "Ketro",
@@ -5305,11 +5297,11 @@
     },
     "vkLIflUJ": {
       "app_name": "Windows App Mobile",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-11"
+      "last_modify": "2026-12-21"
     },
     "hw76phYi": {
       "app_name": "Microsoft Word",
@@ -5977,11 +5969,11 @@
     },
     "JfpY3pHe": {
       "app_name": "闲鱼",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2026-12-21"
     },
     "u07lq6bj": {
       "app_name": "喜马拉雅FM",
@@ -7095,12 +7087,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-17"
+      "last_modify": "2026-12-21"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7522,11 +7514,11 @@
     },
     "YD6CKdCj": {
       "app_name": "Ralphy",
-      "status": "F",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-11"
+      "last_modify": "2026-12-21"
     },
     "haKP2pHC": {
       "app_name": "Spring Beta for Twitter",
@@ -8075,12 +8067,12 @@
     },
     "QrKBvj5S": {
       "app_name": "Mons: SSH & Agent Terminal",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-21"
     },
     "PQxKkGn8": {
       "app_name": "DuoPoint",
@@ -8115,14 +8107,6 @@
         "macos"
       ],
       "last_modify": "2026-11-16"
-    },
-    "Eh5fY7uB": {
-      "app_name": "twoyi",
-      "status": "D",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-11-20"
     },
     "75k7dhRt": {
       "app_name": "Lanewall: Merge Tower Defense",
