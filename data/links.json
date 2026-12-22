@@ -621,11 +621,11 @@
     },
     "E7AnyPlA": {
       "app_name": "Cheatsheet",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-21"
+      "last_modify": "2026-12-22"
     },
     "K120Muoy": {
       "app_name": "Chirp for",
@@ -1149,11 +1149,11 @@
     },
     "JdsubPZs": {
       "app_name": "Firefox Beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-21"
+      "last_modify": "2026-12-22"
     },
     "dH8lkFZi": {
       "app_name": "Firefox Focus",
@@ -3831,11 +3831,11 @@
     },
     "l72L1OK3": {
       "app_name": "waipu.tv",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-22"
     },
     "wx9CLYdl": {
       "app_name": "Wall am I",
@@ -4239,11 +4239,11 @@
     },
     "iPWLRpZu": {
       "app_name": "Onion Browser",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-08"
+      "last_modify": "2026-12-22"
     },
     "vxCluwBF": {
       "app_name": "KDE Connect",
@@ -4279,11 +4279,11 @@
     },
     "tmKoQL3t": {
       "app_name": "iRime输入法-小鹤双拼五笔郑码输入法 beta",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-23"
+      "last_modify": "2026-12-22"
     },
     "AzU6kAzX": {
       "app_name": "Egern beta",
@@ -4407,11 +4407,11 @@
     },
     "e7mCOEeg": {
       "app_name": "Deezer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-02-19"
+      "last_modify": "2026-12-22"
     },
     "cw8X7LeO": {
       "app_name": "Katunizer",
@@ -4927,14 +4927,6 @@
       ],
       "last_modify": "2026-11-09"
     },
-    "P5UOcDLa": {
-      "app_name": "QR File Transfer",
-      "status": "D",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-11-21"
-    },
     "syX6IOJF": {
       "app_name": "Life360: Find Friends & Family beta",
       "status": "Y",
@@ -5191,14 +5183,6 @@
       ],
       "last_modify": "2026-08-13"
     },
-    "JaRYx1fE": {
-      "app_name": "FM Radio x Radddio App",
-      "status": "D",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-11-21"
-    },
     "90DvGBOE": {
       "app_name": "Onion Browser",
       "status": "F",
@@ -5225,11 +5209,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-21"
+      "last_modify": "2026-12-22"
     },
     "VnGZhjsZ": {
       "app_name": "Ketro",
@@ -5297,11 +5281,11 @@
     },
     "vkLIflUJ": {
       "app_name": "Windows App Mobile",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-21"
+      "last_modify": "2026-12-22"
     },
     "hw76phYi": {
       "app_name": "Microsoft Word",
@@ -5329,11 +5313,11 @@
     },
     "98X2u19n": {
       "app_name": "PopCin",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-13"
+      "last_modify": "2026-12-22"
     },
     "5hmQk6ba": {
       "app_name": "Star Wander - AR Night Sky Map",
@@ -5905,11 +5889,11 @@
     },
     "iSTXkF4K": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-17"
+      "last_modify": "2026-12-22"
     },
     "dTUO1uyt": {
       "app_name": "番茄小说 - 热门短剧全本小说电子书阅读器",
@@ -6221,11 +6205,11 @@
     },
     "MnsYnB0s": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2026-12-22"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账-无广告自动记账软件 & 预算 & 资产管理",
@@ -6438,11 +6422,11 @@
     },
     "406CXlN8": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-17"
+      "last_modify": "2026-12-22"
     },
     "m2kxP5cw": {
       "app_name": "Notion AI",
@@ -7604,19 +7588,19 @@
     },
     "PY8GMkKa": {
       "app_name": "Booklook",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-17"
+      "last_modify": "2026-12-22"
     },
     "8Du8Jr5r": {
       "app_name": "Loopalette",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-22"
+      "last_modify": "2026-12-22"
     },
     "f7xjFGQb": {
       "app_name": "Moss Terminal",
@@ -7684,7 +7668,7 @@
     },
     "jTWDHuZE": {
       "app_name": "Yattee",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados",
@@ -7692,7 +7676,7 @@
         "tvos",
         "visionos"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-22"
     },
     "P2WqdUYS": {
       "app_name": "Oxbit",
