@@ -4239,11 +4239,11 @@
     },
     "iPWLRpZu": {
       "app_name": "Onion Browser",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-22"
+      "last_modify": "2026-12-23"
     },
     "vxCluwBF": {
       "app_name": "KDE Connect",
@@ -5065,11 +5065,11 @@
     },
     "eO265vw7": {
       "app_name": "Grindr - Gay Dating & Chat",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2026-12-23"
     },
     "2NZLBFyb": {
       "app_name": "Monzo Bank - Mobile Banking",
@@ -5209,11 +5209,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-22"
+      "last_modify": "2026-12-23"
     },
     "VnGZhjsZ": {
       "app_name": "Ketro",
@@ -5825,11 +5825,11 @@
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 海量热门短剧随心看",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-11"
+      "last_modify": "2026-12-23"
     },
     "mAE3jS7i": {
       "app_name": "豆包",
@@ -6091,11 +6091,11 @@
     },
     "Cg7UTrme": {
       "app_name": "UTM Virtual Machines",
-      "status": "F",
+      "status": "N",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-11-21"
+      "last_modify": "2026-12-23"
     },
     "2xC6J4zN": {
       "app_name": "TP-Link Deco",
@@ -6745,11 +6745,11 @@
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2026-12-23"
     },
     "SqNPfdxq": {
       "app_name": "Swiftfin",
@@ -7572,11 +7572,11 @@
     },
     "MfvYwX9T": {
       "app_name": "Word Wise Vocabulary",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-09"
+      "last_modify": "2026-12-23"
     },
     "5yWqNvbx": {
       "app_name": "HLSDownloader",
@@ -7668,7 +7668,7 @@
     },
     "jTWDHuZE": {
       "app_name": "Yattee",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados",
@@ -7676,7 +7676,7 @@
         "tvos",
         "visionos"
       ],
-      "last_modify": "2026-12-22"
+      "last_modify": "2026-12-23"
     },
     "P2WqdUYS": {
       "app_name": "Oxbit",
@@ -8564,12 +8564,12 @@
     },
     "DkeWfEmM": {
       "app_name": "Herald TV Companion",
-      "status": "Y",
+      "status": "D",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2026-12-23"
     },
     "Y4hrJJrt": {
       "app_name": "StarBlocker",
