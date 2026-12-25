@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (325 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (326 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 325 apps are currently accepting new testers! Click the links to join._
+_✅ These 326 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -255,6 +255,7 @@ _✅ These 325 apps are currently accepting new testers! Click the links to join
 | Sojourner: Habits & Training | [https://testflight.apple.com/join/FM5Tw7G5](https://testflight.apple.com/join/FM5Tw7G5) | Y | 2026-11-16 |
 | Sorven: Home Asset Inventory | [https://testflight.apple.com/join/hdUaxTTc](https://testflight.apple.com/join/hdUaxTTc) | Y | 2026-08-24 |
 | Soulver 3 | [https://testflight.apple.com/join/Vlb55Wtr](https://testflight.apple.com/join/Vlb55Wtr) | Y | 2026-04-23 |
+| Soundpost Music | [https://testflight.apple.com/join/MeqRavRb](https://testflight.apple.com/join/MeqRavRb) | Y | 2026-12-25 |
 | Spark Mail - Email by Readdle | [https://testflight.apple.com/join/O2wj7i0x](https://testflight.apple.com/join/O2wj7i0x) | Y | 2025-12-22 |
 | Spendee Budget Money Tracker | [https://testflight.apple.com/join/qsfCtbEy](https://testflight.apple.com/join/qsfCtbEy) | Y | 2026-08-25 |
 | Spohad | [https://testflight.apple.com/join/TBxWaPBr](https://testflight.apple.com/join/TBxWaPBr) | Y | 2026-10-14 |
