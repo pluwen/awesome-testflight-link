@@ -28,11 +28,11 @@
     },
     "Tqr03a4h": {
       "app_name": "MenubarX",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-08-13"
+      "last_modify": "2026-12-25"
     },
     "QN934ULR": {
       "app_name": "APTV-Mac beta",
@@ -621,11 +621,11 @@
     },
     "E7AnyPlA": {
       "app_name": "Cheatsheet",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-22"
+      "last_modify": "2026-12-25"
     },
     "K120Muoy": {
       "app_name": "Chirp for",
@@ -1517,11 +1517,11 @@
     },
     "ixTrfIgF": {
       "app_name": "HexT",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-09"
+      "last_modify": "2026-12-25"
     },
     "igNR5W26": {
       "app_name": "HeyShare: Send files to anyone",
@@ -2045,11 +2045,11 @@
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24"
+      "last_modify": "2026-12-25"
     },
     "yhIhAvjp": {
       "app_name": "Microsoft SwiftKey Keyboard",
@@ -4207,11 +4207,11 @@
     },
     "YSo8aVCS": {
       "app_name": "Notion",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24"
+      "last_modify": "2026-12-25"
     },
     "ky5bRwMY": {
       "app_name": "Chanyan",
@@ -4407,11 +4407,11 @@
     },
     "e7mCOEeg": {
       "app_name": "Deezer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24"
+      "last_modify": "2026-12-25"
     },
     "cw8X7LeO": {
       "app_name": "Katunizer",
@@ -4639,11 +4639,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2026-12-25"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -4695,11 +4695,11 @@
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-25"
     },
     "lNC9vsQM": {
       "app_name": "Icon Simulator beta",
@@ -4759,11 +4759,11 @@
     },
     "pLmKZJKw": {
       "app_name": "TikTok",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24"
+      "last_modify": "2026-12-25"
     },
     "1KDD1Gqr": {
       "app_name": "Peerlist",
@@ -5097,11 +5097,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-25"
     },
     "lCeTuDKM": {
       "app_name": "Element Messenger",
@@ -5297,11 +5297,11 @@
     },
     "3lIiz1eZ": {
       "app_name": "Microsoft Excel",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-17"
+      "last_modify": "2026-12-25"
     },
     "uDgoqfGS": {
       "app_name": "Microsoft OneNote",
@@ -5465,11 +5465,11 @@
     },
     "pm1jk978": {
       "app_name": "iCost记账-快速简洁好用的记账理财助手&记账软件",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-25"
     },
     "ONuHkBRv": {
       "app_name": "Maxthon Cloud Web Browser",
@@ -6951,12 +6951,12 @@
     },
     "EGSsGRn7": {
       "app_name": "CoMaps",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-24"
+      "last_modify": "2026-12-25"
     },
     "MJYg86PA": {
       "app_name": "WhoWhom",
@@ -7113,11 +7113,11 @@
     },
     "aJTSf47G": {
       "app_name": "Catch: Grocery Lists",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-17"
+      "last_modify": "2026-12-25"
     },
     "hpcJFGFJ": {
       "app_name": "Zoomie",
@@ -7668,7 +7668,7 @@
     },
     "jTWDHuZE": {
       "app_name": "Yattee",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados",
@@ -7676,7 +7676,7 @@
         "tvos",
         "visionos"
       ],
-      "last_modify": "2026-12-23"
+      "last_modify": "2026-12-25"
     },
     "P2WqdUYS": {
       "app_name": "Oxbit",
@@ -8252,12 +8252,12 @@
     },
     "X5nAmQea": {
       "app_name": "NAS Filer",
-      "status": "Y",
+      "status": "D",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-25"
     },
     "Bxv6BpKz": {
       "app_name": "Meowtch: Cat Dating & Friends",
