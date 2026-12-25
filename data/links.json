@@ -8679,6 +8679,16 @@
         "macos"
       ],
       "last_modify": "2026-12-25"
+    },
+    "hjkpCePA": {
+      "app_name": "RipSet",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "last_modify": "2026-12-25"
     }
   }
 }
