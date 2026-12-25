@@ -8689,6 +8689,14 @@
         "macos"
       ],
       "last_modify": "2026-12-25"
+    },
+    "DCrvvcbG": {
+      "app_name": "Just Smaller: Image Compressor",
+      "status": "Y",
+      "tables": [
+        "macos"
+      ],
+      "last_modify": "2026-12-25"
     }
   }
 }
