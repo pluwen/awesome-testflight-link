@@ -8697,6 +8697,14 @@
         "macos"
       ],
       "last_modify": "2026-12-25"
+    },
+    "SJQXDRN9": {
+      "app_name": "Bloop & Bling",
+      "status": "Y",
+      "tables": [
+        "ipados"
+      ],
+      "last_modify": "2026-12-25"
     }
   }
 }

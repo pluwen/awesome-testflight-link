@@ -1102,15 +1102,16 @@ _⚠️ These 90 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (47 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (48 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 47 apps are currently accepting new testers! Click the links to join._
+_✅ These 48 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
 | AuditionAlly | [https://testflight.apple.com/join/5wKMdDAQ](https://testflight.apple.com/join/5wKMdDAQ) | Y | 2026-12-13 |
 | Azkar & Dhikr Counter: Morvale | [https://testflight.apple.com/join/kdVZF8Ad](https://testflight.apple.com/join/kdVZF8Ad) | Y | 2026-12-15 |
 | BitMatch: Verified Offload | [https://testflight.apple.com/join/eYvCADyn](https://testflight.apple.com/join/eYvCADyn) | Y | 2026-12-10 |
+| Bloop & Bling | [https://testflight.apple.com/join/SJQXDRN9](https://testflight.apple.com/join/SJQXDRN9) | Y | 2026-12-25 |
 | Bravo Ledger | [https://testflight.apple.com/join/cUyuGdb9](https://testflight.apple.com/join/cUyuGdb9) | Y | 2026-10-26 |
 | Burden: Purchase Check | [https://testflight.apple.com/join/ze5Bhrkc](https://testflight.apple.com/join/ze5Bhrkc) | Y | 2026-09-09 |
 | Cali Pages | [https://testflight.apple.com/join/fV1dvwAq](https://testflight.apple.com/join/fV1dvwAq) | Y | 2026-06-03 |
