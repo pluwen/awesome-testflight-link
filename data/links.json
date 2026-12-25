@@ -8669,6 +8669,16 @@
         "ios"
       ],
       "last_modify": "2026-12-25"
+    },
+    "msvneEdJ": {
+      "app_name": "OmitPDF",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "last_modify": "2026-12-25"
     }
   }
 }
