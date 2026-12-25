@@ -8731,6 +8731,15 @@
         "ios"
       ],
       "last_modify": "2026-12-25"
+    },
+    "HU5pgy72": {
+      "app_name": "Bundle - Chat, Docs & Mail",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-25"
     }
   }
 }
