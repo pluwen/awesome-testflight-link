@@ -8740,6 +8740,15 @@
         "ipados"
       ],
       "last_modify": "2026-12-26"
+    },
+    "bc5KFRJU": {
+      "app_name": "CursorJet",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-26"
     }
   }
 }

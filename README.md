@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (325 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (326 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 325 apps are currently accepting new testers! Click the links to join._
+_✅ These 326 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -75,6 +75,7 @@ _✅ These 325 apps are currently accepting new testers! Click the links to join
 | Counterstack: Stack & Survive | [https://testflight.apple.com/join/mT7v6a2F](https://testflight.apple.com/join/mT7v6a2F) | Y | 2026-12-07 |
 | Cs Music Player | [https://testflight.apple.com/join/dU2r1pkq](https://testflight.apple.com/join/dU2r1pkq) | Y | 2026-11-05 |
 | CubeRoots Ivy | [https://testflight.apple.com/join/bKeCDTcj](https://testflight.apple.com/join/bKeCDTcj) | Y | 2026-07-22 |
+| CursorJet | [https://testflight.apple.com/join/bc5KFRJU](https://testflight.apple.com/join/bc5KFRJU) | Y | 2026-12-26 |
 | Cuterdio - Internet Radio | [https://testflight.apple.com/join/3zVoYTjL](https://testflight.apple.com/join/3zVoYTjL) | Y | 2026-11-04 |
 | Darts X01 & Cricket: Tungsta | [https://testflight.apple.com/join/Pv4wkX9V](https://testflight.apple.com/join/Pv4wkX9V) | Y | 2026-12-17 |
 | Debit & Credit | [https://testflight.apple.com/join/FvufwHrV](https://testflight.apple.com/join/FvufwHrV) | Y | 2025-12-22 |
@@ -1106,9 +1107,9 @@ _⚠️ These 93 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (50 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (51 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 50 apps are currently accepting new testers! Click the links to join._
+_✅ These 51 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1121,6 +1122,7 @@ _✅ These 50 apps are currently accepting new testers! Click the links to join.
 | Burden: Purchase Check | [https://testflight.apple.com/join/ze5Bhrkc](https://testflight.apple.com/join/ze5Bhrkc) | Y | 2026-09-09 |
 | Cali Pages | [https://testflight.apple.com/join/fV1dvwAq](https://testflight.apple.com/join/fV1dvwAq) | Y | 2026-06-03 |
 | CubeRoots Ivy | [https://testflight.apple.com/join/bKeCDTcj](https://testflight.apple.com/join/bKeCDTcj) | Y | 2026-07-22 |
+| CursorJet | [https://testflight.apple.com/join/bc5KFRJU](https://testflight.apple.com/join/bc5KFRJU) | Y | 2026-12-26 |
 | Cuterdio - Internet Radio | [https://testflight.apple.com/join/3zVoYTjL](https://testflight.apple.com/join/3zVoYTjL) | Y | 2026-11-04 |
 | Darts X01 & Cricket: Tungsta | [https://testflight.apple.com/join/Pv4wkX9V](https://testflight.apple.com/join/Pv4wkX9V) | Y | 2026-12-17 |
 | Deepheart: Idle Dwarf Mine | [https://testflight.apple.com/join/Q8edByvN](https://testflight.apple.com/join/Q8edByvN) | Y | 2026-10-23 |
