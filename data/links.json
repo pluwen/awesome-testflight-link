@@ -1285,11 +1285,11 @@
     },
     "vbfCKamq": {
       "app_name": "FRITZ!App WLAN",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2026-12-26"
     },
     "bZIZeB4N": {
       "app_name": "Fugl",
@@ -5209,11 +5209,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-23"
+      "last_modify": "2026-12-26"
     },
     "VnGZhjsZ": {
       "app_name": "Ketro",
@@ -5297,11 +5297,11 @@
     },
     "3lIiz1eZ": {
       "app_name": "Microsoft Excel",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-25"
+      "last_modify": "2026-12-26"
     },
     "uDgoqfGS": {
       "app_name": "Microsoft OneNote",
@@ -6140,11 +6140,11 @@
     },
     "2oZuwSHJ": {
       "app_name": "Angel Live - tvOS",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "tvos"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-26"
     },
     "4GWAwNsU": {
       "app_name": "Focus – Productivity Timer",
@@ -6247,12 +6247,12 @@
     },
     "q6gm0qgr": {
       "app_name": "VLC media player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-13"
+      "last_modify": "2026-12-26"
     },
     "64yNbkhM": {
       "app_name": "Studious: Focus Timer",
