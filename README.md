@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (326 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (327 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 326 apps are currently accepting new testers! Click the links to join._
+_✅ These 327 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -43,6 +43,7 @@ _✅ These 326 apps are currently accepting new testers! Click the links to join
 | Ampena | [https://testflight.apple.com/join/6jNjRJ9e](https://testflight.apple.com/join/6jNjRJ9e) | Y | 2026-11-25 |
 | AnyList | [https://testflight.apple.com/join/xwvLPc6o](https://testflight.apple.com/join/xwvLPc6o) | Y | 2025-12-22 |
 | AuditionAlly | [https://testflight.apple.com/join/5wKMdDAQ](https://testflight.apple.com/join/5wKMdDAQ) | Y | 2026-12-13 |
+| Auraland | [https://testflight.apple.com/join/uCktUSum](https://testflight.apple.com/join/uCktUSum) | Y | 2026-12-26 |
 | AURIGA: Chariot Racing | [https://testflight.apple.com/join/2vZxD2HX](https://testflight.apple.com/join/2vZxD2HX) | Y | 2026-11-27 |
 | Avec: Best way to write emails | [https://testflight.apple.com/join/3JR2HxjZ](https://testflight.apple.com/join/3JR2HxjZ) | Y | 2026-08-25 |
 | Azkar & Dhikr Counter: Morvale | [https://testflight.apple.com/join/kdVZF8Ad](https://testflight.apple.com/join/kdVZF8Ad) | Y | 2026-12-15 |

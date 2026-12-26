@@ -8749,6 +8749,14 @@
         "ipados"
       ],
       "last_modify": "2026-12-26"
+    },
+    "uCktUSum": {
+      "app_name": "Auraland",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-26"
     }
   }
 }
