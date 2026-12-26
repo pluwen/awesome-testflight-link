@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (324 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (325 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 324 apps are currently accepting new testers! Click the links to join._
+_✅ These 325 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -183,6 +183,7 @@ _✅ These 324 apps are currently accepting new testers! Click the links to join
 | Moss Terminal | [https://testflight.apple.com/join/f7xjFGQb](https://testflight.apple.com/join/f7xjFGQb) | Y | 2026-09-22 |
 | My Vinyl+ Scanner for Discogs | [https://testflight.apple.com/join/BkXvMy3S](https://testflight.apple.com/join/BkXvMy3S) | Y | 2026-06-09 |
 | MyFRITZ!App | [https://testflight.apple.com/join/U0v1rBE5](https://testflight.apple.com/join/U0v1rBE5) | Y | 2025-12-22 |
+| NAS Filer | [https://testflight.apple.com/join/ZeuS8TEk](https://testflight.apple.com/join/ZeuS8TEk) | Y | 2026-12-26 |
 | NewQuake: Earthquake Tracker | [https://testflight.apple.com/join/BnUHddV8](https://testflight.apple.com/join/BnUHddV8) | Y | 2026-08-24 |
 | Newsbite | [https://testflight.apple.com/join/7sus3M6q](https://testflight.apple.com/join/7sus3M6q) | Y | 2026-11-28 |
 | Noravane: Private Browser | [https://testflight.apple.com/join/PB7Gvzhb](https://testflight.apple.com/join/PB7Gvzhb) | Y | 2026-12-25 |
@@ -1087,13 +1088,12 @@ _⚠️ These 93 apps have reached their tester limit. Try checking back later._
 </details>
 
 <details >
-<summary><strong>Removed (7 apps)</strong> - Apps that have been removed from TestFlight</summary>
+<summary><strong>Removed (6 apps)</strong> - Apps that have been removed from TestFlight</summary>
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
 | Anvil – Offline AI Assistant | [https://testflight.apple.com/join/5JGCZpxt](https://testflight.apple.com/join/5JGCZpxt) | D | 2026-12-03 |
 | Herald TV Companion | [https://testflight.apple.com/join/DkeWfEmM](https://testflight.apple.com/join/DkeWfEmM) | D | 2026-12-23 |
-| NAS Filer | [https://testflight.apple.com/join/X5nAmQea](https://testflight.apple.com/join/X5nAmQea) | D | 2026-12-25 |
 | Pebble Sphere | [https://testflight.apple.com/join/7fg4Bj4z](https://testflight.apple.com/join/7fg4Bj4z) | D | 2026-12-18 |
 | Sudoku Mori: Daily Puzzles | [https://testflight.apple.com/join/urXcQG8n](https://testflight.apple.com/join/urXcQG8n) | D | 2026-12-01 |
 | Unknown | [https://testflight.apple.com/join/rHjEHXGw](https://testflight.apple.com/join/rHjEHXGw) | D | 2026-12-03 |
@@ -1106,9 +1106,9 @@ _⚠️ These 93 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (49 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (50 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 49 apps are currently accepting new testers! Click the links to join._
+_✅ These 50 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1138,6 +1138,7 @@ _✅ These 49 apps are currently accepting new testers! Click the links to join.
 | Mons: SSH & Agent Terminal | [https://testflight.apple.com/join/QrKBvj5S](https://testflight.apple.com/join/QrKBvj5S) | Y | 2026-12-21 |
 | Moon FM - The Podcasts App | [https://testflight.apple.com/join/c6NtF2xP](https://testflight.apple.com/join/c6NtF2xP) | Y | 2026-09-27 |
 | My Vinyl+ Scanner for Discogs | [https://testflight.apple.com/join/BkXvMy3S](https://testflight.apple.com/join/BkXvMy3S) | Y | 2026-06-09 |
+| NAS Filer | [https://testflight.apple.com/join/ZeuS8TEk](https://testflight.apple.com/join/ZeuS8TEk) | Y | 2026-12-26 |
 | Noravane: Private Browser | [https://testflight.apple.com/join/PB7Gvzhb](https://testflight.apple.com/join/PB7Gvzhb) | Y | 2026-12-25 |
 | OmitPDF | [https://testflight.apple.com/join/msvneEdJ](https://testflight.apple.com/join/msvneEdJ) | Y | 2026-12-25 |
 | Oxbit | [https://testflight.apple.com/join/P2WqdUYS](https://testflight.apple.com/join/P2WqdUYS) | Y | 2026-10-06 |
@@ -1204,12 +1205,11 @@ _⚠️ These 5 apps have reached their tester limit. Try checking back later._
 </details>
 
 <details >
-<summary><strong>Removed (3 apps)</strong> - Apps that have been removed from TestFlight</summary>
+<summary><strong>Removed (2 apps)</strong> - Apps that have been removed from TestFlight</summary>
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
 | Herald TV Companion | [https://testflight.apple.com/join/DkeWfEmM](https://testflight.apple.com/join/DkeWfEmM) | D | 2026-12-23 |
-| NAS Filer | [https://testflight.apple.com/join/X5nAmQea](https://testflight.apple.com/join/X5nAmQea) | D | 2026-12-25 |
 | Sudoku Mori: Daily Puzzles | [https://testflight.apple.com/join/urXcQG8n](https://testflight.apple.com/join/urXcQG8n) | D | 2026-12-01 |
 
 </details>
