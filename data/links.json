@@ -8757,6 +8757,16 @@
         "ios"
       ],
       "last_modify": "2026-12-26"
+    },
+    "Wy5aYg76": {
+      "app_name": "Arbor: Your Photo Curator",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "last_modify": "2026-12-26"
     }
   }
 }

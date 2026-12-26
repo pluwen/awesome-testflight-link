@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (327 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (328 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 327 apps are currently accepting new testers! Click the links to join._
+_✅ These 328 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ _✅ These 327 apps are currently accepting new testers! Click the links to join
 | AmazFaces | [https://testflight.apple.com/join/4hBEKHHg](https://testflight.apple.com/join/4hBEKHHg) | Y | 2025-12-22 |
 | Ampena | [https://testflight.apple.com/join/6jNjRJ9e](https://testflight.apple.com/join/6jNjRJ9e) | Y | 2026-11-25 |
 | AnyList | [https://testflight.apple.com/join/xwvLPc6o](https://testflight.apple.com/join/xwvLPc6o) | Y | 2025-12-22 |
+| Arbor: Your Photo Curator | [https://testflight.apple.com/join/Wy5aYg76](https://testflight.apple.com/join/Wy5aYg76) | Y | 2026-12-26 |
 | AuditionAlly | [https://testflight.apple.com/join/5wKMdDAQ](https://testflight.apple.com/join/5wKMdDAQ) | Y | 2026-12-13 |
 | Auraland | [https://testflight.apple.com/join/uCktUSum](https://testflight.apple.com/join/uCktUSum) | Y | 2026-12-26 |
 | AURIGA: Chariot Racing | [https://testflight.apple.com/join/2vZxD2HX](https://testflight.apple.com/join/2vZxD2HX) | Y | 2026-11-27 |
@@ -1108,12 +1109,13 @@ _⚠️ These 93 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (51 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (52 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 51 apps are currently accepting new testers! Click the links to join._
+_✅ These 52 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
+| Arbor: Your Photo Curator | [https://testflight.apple.com/join/Wy5aYg76](https://testflight.apple.com/join/Wy5aYg76) | Y | 2026-12-26 |
 | AuditionAlly | [https://testflight.apple.com/join/5wKMdDAQ](https://testflight.apple.com/join/5wKMdDAQ) | Y | 2026-12-13 |
 | Azkar & Dhikr Counter: Morvale | [https://testflight.apple.com/join/kdVZF8Ad](https://testflight.apple.com/join/kdVZF8Ad) | Y | 2026-12-15 |
 | BitMatch: Verified Offload | [https://testflight.apple.com/join/eYvCADyn](https://testflight.apple.com/join/eYvCADyn) | Y | 2026-12-10 |
@@ -1222,12 +1224,13 @@ _⚠️ These 5 apps have reached their tester limit. Try checking back later._
 ## macOS App List
 
 <details open>
-<summary><strong>Available (29 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (30 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 29 apps are currently accepting new testers! Click the links to join._
+_✅ These 30 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
+| Arbor: Your Photo Curator | [https://testflight.apple.com/join/Wy5aYg76](https://testflight.apple.com/join/Wy5aYg76) | Y | 2026-12-26 |
 | AudioRoo | [https://testflight.apple.com/join/JCFgBW83](https://testflight.apple.com/join/JCFgBW83) | Y | 2026-08-12 |
 | AutoMounter | [https://testflight.apple.com/join/D2t2SGg9](https://testflight.apple.com/join/D2t2SGg9) | Y | 2026-09-04 |
 | Blackbird Text | [https://testflight.apple.com/join/Wm7SvvG9](https://testflight.apple.com/join/Wm7SvvG9) | Y | 2026-11-26 |
