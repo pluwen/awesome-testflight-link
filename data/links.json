@@ -8767,6 +8767,14 @@
         "macos"
       ],
       "last_modify": "2026-12-26"
+    },
+    "ZT5eRtyq": {
+      "app_name": "TalkHop: Walkie Talkie",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-27"
     }
   }
 }
