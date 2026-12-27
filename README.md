@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (335 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (336 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 335 apps are currently accepting new testers! Click the links to join._
+_✅ These 336 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -189,6 +189,7 @@ _✅ These 335 apps are currently accepting new testers! Click the links to join
 | NewQuake: Earthquake Tracker | [https://testflight.apple.com/join/BnUHddV8](https://testflight.apple.com/join/BnUHddV8) | Y | 2026-08-24 |
 | Newsbite | [https://testflight.apple.com/join/7sus3M6q](https://testflight.apple.com/join/7sus3M6q) | Y | 2026-11-28 |
 | Noravane: Private Browser | [https://testflight.apple.com/join/PB7Gvzhb](https://testflight.apple.com/join/PB7Gvzhb) | Y | 2026-12-25 |
+| North Memory | [https://testflight.apple.com/join/3nGNKXeS](https://testflight.apple.com/join/3nGNKXeS) | Y | 2026-12-27 |
 | NotaMark | [https://testflight.apple.com/join/X4Gdpasm](https://testflight.apple.com/join/X4Gdpasm) | Y | 2026-12-27 |
 | Notion AI | [https://testflight.apple.com/join/m2kxP5cw](https://testflight.apple.com/join/m2kxP5cw) | Y | 2026-05-08 |
 | NS Travel Planner | [https://testflight.apple.com/join/ldBwapIg](https://testflight.apple.com/join/ldBwapIg) | Y | 2025-12-22 |
