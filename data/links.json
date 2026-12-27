@@ -8775,6 +8775,16 @@
         "ios"
       ],
       "last_modify": "2026-12-27"
+    },
+    "49F6zZWA": {
+      "app_name": "Fogón",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "last_modify": "2026-12-27"
     }
   }
 }

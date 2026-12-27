@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (329 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (330 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 329 apps are currently accepting new testers! Click the links to join._
+_✅ These 330 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -108,6 +108,7 @@ _✅ These 329 apps are currently accepting new testers! Click the links to join
 | Firewalla | [https://testflight.apple.com/join/qtUnSjJp](https://testflight.apple.com/join/qtUnSjJp) | Y | 2025-12-22 |
 | FisherGuy: Fishing Spots | [https://testflight.apple.com/join/SDPuZ4bP](https://testflight.apple.com/join/SDPuZ4bP) | Y | 2026-12-10 |
 | Flashcards Quiz Maker: Retaino | [https://testflight.apple.com/join/gj7fRE5C](https://testflight.apple.com/join/gj7fRE5C) | Y | 2026-12-15 |
+| Fogón | [https://testflight.apple.com/join/49F6zZWA](https://testflight.apple.com/join/49F6zZWA) | Y | 2026-12-27 |
 | FotMob Live Soccer Scores | [https://testflight.apple.com/join/zEAwGlrV](https://testflight.apple.com/join/zEAwGlrV) | Y | 2025-12-22 |
 | FPS Booster: PC & Ping Fix | [https://testflight.apple.com/join/kz5X9XqX](https://testflight.apple.com/join/kz5X9XqX) | Y | 2026-12-17 |
 | FRITZ!App Fon | [https://testflight.apple.com/join/SGGCxyRp](https://testflight.apple.com/join/SGGCxyRp) | Y | 2025-12-22 |
@@ -1110,9 +1111,9 @@ _⚠️ These 93 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (51 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (52 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 51 apps are currently accepting new testers! Click the links to join._
+_✅ These 52 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1134,6 +1135,7 @@ _✅ These 51 apps are currently accepting new testers! Click the links to join.
 | Ellie - Daily Planner | [https://testflight.apple.com/join/mX1G5TQi](https://testflight.apple.com/join/mX1G5TQi) | Y | 2026-02-02 |
 | FaithVoice | [https://testflight.apple.com/join/ypzb4Npw](https://testflight.apple.com/join/ypzb4Npw) | Y | 2026-08-14 |
 | Flashcards Quiz Maker: Retaino | [https://testflight.apple.com/join/gj7fRE5C](https://testflight.apple.com/join/gj7fRE5C) | Y | 2026-12-15 |
+| Fogón | [https://testflight.apple.com/join/49F6zZWA](https://testflight.apple.com/join/49F6zZWA) | Y | 2026-12-27 |
 | Generator Tracker: Run Hours | [https://testflight.apple.com/join/wZcGdJar](https://testflight.apple.com/join/wZcGdJar) | Y | 2026-10-22 |
 | Home Assistant | [https://testflight.apple.com/join/1AlPbnLZ](https://testflight.apple.com/join/1AlPbnLZ) | Y | 2026-11-29 |
 | Hopbit | [https://testflight.apple.com/join/wqnfUFwe](https://testflight.apple.com/join/wqnfUFwe) | Y | 2026-07-22 |
@@ -1225,9 +1227,9 @@ _⚠️ These 6 apps have reached their tester limit. Try checking back later._
 ## macOS App List
 
 <details open>
-<summary><strong>Available (29 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (30 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 29 apps are currently accepting new testers! Click the links to join._
+_✅ These 30 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1242,6 +1244,7 @@ _✅ These 29 apps are currently accepting new testers! Click the links to join.
 | Cuterdio - Internet Radio | [https://testflight.apple.com/join/3zVoYTjL](https://testflight.apple.com/join/3zVoYTjL) | Y | 2026-11-04 |
 | Distill Player | [https://testflight.apple.com/join/TkBNQZP2](https://testflight.apple.com/join/TkBNQZP2) | Y | 2026-02-02 |
 | Dropover - Easier Drag & Drop | [https://testflight.apple.com/join/vI2iTOSj](https://testflight.apple.com/join/vI2iTOSj) | Y | 2026-06-04 |
+| Fogón | [https://testflight.apple.com/join/49F6zZWA](https://testflight.apple.com/join/49F6zZWA) | Y | 2026-12-27 |
 | Headphone Control – ANC & EQ | [https://testflight.apple.com/join/e7S1TqA1](https://testflight.apple.com/join/e7S1TqA1) | Y | 2026-11-16 |
 | Home Assistant | [https://testflight.apple.com/join/1AlPbnLZ](https://testflight.apple.com/join/1AlPbnLZ) | Y | 2026-11-29 |
 | Just Smaller: Image Compressor | [https://testflight.apple.com/join/DCrvvcbG](https://testflight.apple.com/join/DCrvvcbG) | Y | 2026-12-25 |
