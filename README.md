@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (333 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (334 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 333 apps are currently accepting new testers! Click the links to join._
+_✅ These 334 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -155,6 +155,7 @@ _✅ These 333 apps are currently accepting new testers! Click the links to join
 | LifeOS Beta | [https://testflight.apple.com/join/nundd6bS](https://testflight.apple.com/join/nundd6bS) | Y | 2026-08-24 |
 | LIFX | [https://testflight.apple.com/join/TYoQEz4T](https://testflight.apple.com/join/TYoQEz4T) | Y | 2025-12-22 |
 | Lily Money | [https://testflight.apple.com/join/vkFytBaz](https://testflight.apple.com/join/vkFytBaz) | Y | 2026-11-20 |
+| Lucky Riot | [https://testflight.apple.com/join/Pg5Bmdk9](https://testflight.apple.com/join/Pg5Bmdk9) | Y | 2026-12-27 |
 | Lupora | [https://testflight.apple.com/join/zjj57upc](https://testflight.apple.com/join/zjj57upc) | Y | 2026-08-24 |
 | MacroDaily: Calories & Macros | [https://testflight.apple.com/join/KpMbapsP](https://testflight.apple.com/join/KpMbapsP) | Y | 2026-11-23 |
 | Marionette VNC Screen Sharing | [https://testflight.apple.com/join/SPfPsPTt](https://testflight.apple.com/join/SPfPsPTt) | Y | 2026-12-07 |

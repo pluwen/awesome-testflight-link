@@ -8811,6 +8811,14 @@
         "ios"
       ],
       "last_modify": "2026-12-27"
+    },
+    "Pg5Bmdk9": {
+      "app_name": "Lucky Riot",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-27"
     }
   }
 }
