@@ -8785,6 +8785,16 @@
         "macos"
       ],
       "last_modify": "2026-12-27"
+    },
+    "X4Gdpasm": {
+      "app_name": "NotaMark",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "last_modify": "2026-12-27"
     }
   }
 }

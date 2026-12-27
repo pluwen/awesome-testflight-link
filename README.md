@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (330 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (331 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 330 apps are currently accepting new testers! Click the links to join._
+_✅ These 331 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -187,6 +187,7 @@ _✅ These 330 apps are currently accepting new testers! Click the links to join
 | NewQuake: Earthquake Tracker | [https://testflight.apple.com/join/BnUHddV8](https://testflight.apple.com/join/BnUHddV8) | Y | 2026-08-24 |
 | Newsbite | [https://testflight.apple.com/join/7sus3M6q](https://testflight.apple.com/join/7sus3M6q) | Y | 2026-11-28 |
 | Noravane: Private Browser | [https://testflight.apple.com/join/PB7Gvzhb](https://testflight.apple.com/join/PB7Gvzhb) | Y | 2026-12-25 |
+| NotaMark | [https://testflight.apple.com/join/X4Gdpasm](https://testflight.apple.com/join/X4Gdpasm) | Y | 2026-12-27 |
 | Notion AI | [https://testflight.apple.com/join/m2kxP5cw](https://testflight.apple.com/join/m2kxP5cw) | Y | 2026-05-08 |
 | NS Travel Planner | [https://testflight.apple.com/join/ldBwapIg](https://testflight.apple.com/join/ldBwapIg) | Y | 2025-12-22 |
 | ntv Nachrichten | [https://testflight.apple.com/join/n65TDvGb](https://testflight.apple.com/join/n65TDvGb) | Y | 2025-12-22 |
@@ -1111,9 +1112,9 @@ _⚠️ These 93 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (52 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (53 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 52 apps are currently accepting new testers! Click the links to join._
+_✅ These 53 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1148,6 +1149,7 @@ _✅ These 52 apps are currently accepting new testers! Click the links to join.
 | My Vinyl+ Scanner for Discogs | [https://testflight.apple.com/join/BkXvMy3S](https://testflight.apple.com/join/BkXvMy3S) | Y | 2026-06-09 |
 | NAS Filer | [https://testflight.apple.com/join/ZeuS8TEk](https://testflight.apple.com/join/ZeuS8TEk) | Y | 2026-12-26 |
 | Noravane: Private Browser | [https://testflight.apple.com/join/PB7Gvzhb](https://testflight.apple.com/join/PB7Gvzhb) | Y | 2026-12-25 |
+| NotaMark | [https://testflight.apple.com/join/X4Gdpasm](https://testflight.apple.com/join/X4Gdpasm) | Y | 2026-12-27 |
 | OmitPDF | [https://testflight.apple.com/join/msvneEdJ](https://testflight.apple.com/join/msvneEdJ) | Y | 2026-12-25 |
 | Oxbit | [https://testflight.apple.com/join/P2WqdUYS](https://testflight.apple.com/join/P2WqdUYS) | Y | 2026-10-06 |
 | Pal Again | [https://testflight.apple.com/join/C3nYXZ7W](https://testflight.apple.com/join/C3nYXZ7W) | Y | 2026-12-07 |
@@ -1227,9 +1229,9 @@ _⚠️ These 6 apps have reached their tester limit. Try checking back later._
 ## macOS App List
 
 <details open>
-<summary><strong>Available (30 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (31 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 30 apps are currently accepting new testers! Click the links to join._
+_✅ These 31 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1253,6 +1255,7 @@ _✅ These 30 apps are currently accepting new testers! Click the links to join.
 | Monal - XMPP Chatting | [https://testflight.apple.com/join/tGH2m5vf](https://testflight.apple.com/join/tGH2m5vf) | Y | 2025-12-22 |
 | Nexus Shell | [https://testflight.apple.com/join/y1F6h3wR](https://testflight.apple.com/join/y1F6h3wR) | Y | 2026-11-08 |
 | Noravane: Private Browser | [https://testflight.apple.com/join/PB7Gvzhb](https://testflight.apple.com/join/PB7Gvzhb) | Y | 2026-12-25 |
+| NotaMark | [https://testflight.apple.com/join/X4Gdpasm](https://testflight.apple.com/join/X4Gdpasm) | Y | 2026-12-27 |
 | NPMusic | [https://testflight.apple.com/join/BzeDCYX4](https://testflight.apple.com/join/BzeDCYX4) | Y | 2026-08-31 |
 | OmitPDF | [https://testflight.apple.com/join/msvneEdJ](https://testflight.apple.com/join/msvneEdJ) | Y | 2026-12-25 |
 | Remote Desktop: Mac & Mouse | [https://testflight.apple.com/join/FypNSuCY](https://testflight.apple.com/join/FypNSuCY) | Y | 2026-12-07 |
