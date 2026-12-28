@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (338 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (339 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 338 apps are currently accepting new testers! Click the links to join._
+_✅ These 339 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -92,6 +92,7 @@ _✅ These 338 apps are currently accepting new testers! Click the links to join
 | Dust: Rally | [https://testflight.apple.com/join/mFCXvEb9](https://testflight.apple.com/join/mFCXvEb9) | Y | 2026-12-21 |
 | Easy List Plan | [https://testflight.apple.com/join/7qcqzkuD](https://testflight.apple.com/join/7qcqzkuD) | Y | 2026-06-03 |
 | EchoDrop | [https://testflight.apple.com/join/42j8T4ns](https://testflight.apple.com/join/42j8T4ns) | Y | 2026-08-24 |
+| Echune | [https://testflight.apple.com/join/h12eEUTT](https://testflight.apple.com/join/h12eEUTT) | Y | 2026-12-28 |
 | Element X - Secure Chat & Call | [https://testflight.apple.com/join/uZbeZCOi](https://testflight.apple.com/join/uZbeZCOi) | Y | 2025-12-22 |
 | Elevate - Brain Training Games | [https://testflight.apple.com/join/IGNkcVTL](https://testflight.apple.com/join/IGNkcVTL) | Y | 2026-06-04 |
 | Ellie - Daily Planner | [https://testflight.apple.com/join/mX1G5TQi](https://testflight.apple.com/join/mX1G5TQi) | Y | 2026-02-02 |
@@ -1119,9 +1120,9 @@ _⚠️ These 93 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (53 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (54 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 53 apps are currently accepting new testers! Click the links to join._
+_✅ These 54 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1140,6 +1141,7 @@ _✅ These 53 apps are currently accepting new testers! Click the links to join.
 | Darts X01 & Cricket: Tungsta | [https://testflight.apple.com/join/Pv4wkX9V](https://testflight.apple.com/join/Pv4wkX9V) | Y | 2026-12-17 |
 | Deepheart: Idle Dwarf Mine | [https://testflight.apple.com/join/Q8edByvN](https://testflight.apple.com/join/Q8edByvN) | Y | 2026-10-23 |
 | DocMate Suite | [https://testflight.apple.com/join/6dAXtmt3](https://testflight.apple.com/join/6dAXtmt3) | Y | 2026-11-01 |
+| Echune | [https://testflight.apple.com/join/h12eEUTT](https://testflight.apple.com/join/h12eEUTT) | Y | 2026-12-28 |
 | Ellie - Daily Planner | [https://testflight.apple.com/join/mX1G5TQi](https://testflight.apple.com/join/mX1G5TQi) | Y | 2026-02-02 |
 | FaithVoice | [https://testflight.apple.com/join/ypzb4Npw](https://testflight.apple.com/join/ypzb4Npw) | Y | 2026-08-14 |
 | Flashcards Quiz Maker: Retaino | [https://testflight.apple.com/join/gj7fRE5C](https://testflight.apple.com/join/gj7fRE5C) | Y | 2026-12-15 |

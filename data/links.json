@@ -8851,6 +8851,15 @@
         "ios"
       ],
       "last_modify": "2026-12-28"
+    },
+    "h12eEUTT": {
+      "app_name": "Echune",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-28"
     }
   }
 }
