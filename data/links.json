@@ -3471,11 +3471,11 @@
     },
     "eP0BTwVi": {
       "app_name": "Television Time",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-27"
+      "last_modify": "2026-12-28"
     },
     "MnuClabg": {
       "app_name": "Termius – SSH client",
@@ -5297,11 +5297,11 @@
     },
     "3lIiz1eZ": {
       "app_name": "Microsoft Excel",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-27"
+      "last_modify": "2026-12-28"
     },
     "uDgoqfGS": {
       "app_name": "Microsoft OneNote",
@@ -5553,11 +5553,11 @@
     },
     "5MWjLpYl": {
       "app_name": "微信读书",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-22"
+      "last_modify": "2026-12-28"
     },
     "LeuKqKYX": {
       "app_name": "捷径社区",
@@ -5889,11 +5889,11 @@
     },
     "iSTXkF4K": {
       "app_name": "微信输入法",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-22"
+      "last_modify": "2026-12-28"
     },
     "dTUO1uyt": {
       "app_name": "番茄小说 - 热门短剧全本小说电子书阅读器",
@@ -5913,11 +5913,11 @@
     },
     "Hm0miNz8": {
       "app_name": "抖音",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10"
+      "last_modify": "2026-12-28"
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
@@ -6422,11 +6422,11 @@
     },
     "406CXlN8": {
       "app_name": "微信输入法",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-22"
+      "last_modify": "2026-12-28"
     },
     "m2kxP5cw": {
       "app_name": "Notion AI",
@@ -6721,11 +6721,11 @@
     },
     "YyuuJcC6": {
       "app_name": "Todo清单 - 跨平台待办事项与番茄钟",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08"
+      "last_modify": "2026-12-28"
     },
     "K28iQVlZ": {
       "app_name": "TikTok -Global Video Community",
@@ -6951,12 +6951,12 @@
     },
     "EGSsGRn7": {
       "app_name": "CoMaps",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-27"
+      "last_modify": "2026-12-28"
     },
     "MJYg86PA": {
       "app_name": "WhoWhom",
@@ -7748,11 +7748,11 @@
     },
     "6Mmry4w4": {
       "app_name": "Loane – Coach de vie & Journal",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-12"
+      "last_modify": "2026-12-28"
     },
     "g86ZVmQN": {
       "app_name": "HEATWAVE - The battle for cold",
