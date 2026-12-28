@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (336 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (337 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 336 apps are currently accepting new testers! Click the links to join._
+_✅ These 337 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -53,6 +53,7 @@ _✅ These 336 apps are currently accepting new testers! Click the links to join
 | BidBloom | [https://testflight.apple.com/join/wkgFgnUu](https://testflight.apple.com/join/wkgFgnUu) | Y | 2026-08-24 |
 | BitMatch: Verified Offload | [https://testflight.apple.com/join/eYvCADyn](https://testflight.apple.com/join/eYvCADyn) | Y | 2026-12-10 |
 | Bonvo.Ski - 3D Ski & Snowboard | [https://testflight.apple.com/join/t1xT7SXk](https://testflight.apple.com/join/t1xT7SXk) | Y | 2026-11-27 |
+| Boopa: Couple Widget & Notes | [https://testflight.apple.com/join/GTS9zNDb](https://testflight.apple.com/join/GTS9zNDb) | Y | 2026-12-28 |
 | Brave | [https://testflight.apple.com/join/Trcbh1o3](https://testflight.apple.com/join/Trcbh1o3) | Y | 2026-11-12 |
 | Bravo Ledger | [https://testflight.apple.com/join/cUyuGdb9](https://testflight.apple.com/join/cUyuGdb9) | Y | 2026-10-26 |
 | Buffer: Social Media Manager | [https://testflight.apple.com/join/DOpMcusn](https://testflight.apple.com/join/DOpMcusn) | Y | 2025-12-22 |
