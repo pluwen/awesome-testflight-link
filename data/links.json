@@ -8860,6 +8860,15 @@
         "ipados"
       ],
       "last_modify": "2026-12-28"
+    },
+    "2W1YtsgY": {
+      "app_name": "Pinnie",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2026-12-30"
     }
   }
 }
