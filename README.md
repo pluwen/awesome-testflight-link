@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (347 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (348 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 347 apps are currently accepting new testers! Click the links to join._
+_✅ These 348 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -189,6 +189,7 @@ _✅ These 347 apps are currently accepting new testers! Click the links to join
 | Moss Terminal | [https://testflight.apple.com/join/f7xjFGQb](https://testflight.apple.com/join/f7xjFGQb) | Y | 2026-09-22 |
 | My Vinyl+ Scanner for Discogs | [https://testflight.apple.com/join/BkXvMy3S](https://testflight.apple.com/join/BkXvMy3S) | Y | 2026-06-09 |
 | MyFRITZ!App | [https://testflight.apple.com/join/U0v1rBE5](https://testflight.apple.com/join/U0v1rBE5) | Y | 2025-12-22 |
+| MétéoTrust : alertes et radar | [https://testflight.apple.com/join/efUkU3Zf](https://testflight.apple.com/join/efUkU3Zf) | Y | 2026-12-31 |
 | NAS Filer | [https://testflight.apple.com/join/ZeuS8TEk](https://testflight.apple.com/join/ZeuS8TEk) | Y | 2026-12-26 |
 | NewQuake: Earthquake Tracker | [https://testflight.apple.com/join/BnUHddV8](https://testflight.apple.com/join/BnUHddV8) | Y | 2026-08-24 |
 | Newsbite | [https://testflight.apple.com/join/7sus3M6q](https://testflight.apple.com/join/7sus3M6q) | Y | 2026-11-28 |
