@@ -8877,6 +8877,16 @@
         "ios"
       ],
       "last_modify": "2026-12-31"
+    },
+    "UMZg5AcQ": {
+      "app_name": "WhatsKee",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "last_modify": "2026-12-31"
     }
   }
 }

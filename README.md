@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (348 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (349 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 348 apps are currently accepting new testers! Click the links to join._
+_✅ These 349 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -318,6 +318,7 @@ _✅ These 348 apps are currently accepting new testers! Click the links to join
 | WatchAmp for Plex | [https://testflight.apple.com/join/vrehhvsY](https://testflight.apple.com/join/vrehhvsY) | Y | 2026-07-07 |
 | WatchWut | [https://testflight.apple.com/join/pabgz2Py](https://testflight.apple.com/join/pabgz2Py) | Y | 2026-12-22 |
 | Weibo intl. beta | [https://testflight.apple.com/join/2LslNUOW](https://testflight.apple.com/join/2LslNUOW) | Y | 2026-12-30 |
+| WhatsKee | [https://testflight.apple.com/join/UMZg5AcQ](https://testflight.apple.com/join/UMZg5AcQ) | Y | 2026-12-31 |
 | What’s New | [https://testflight.apple.com/join/kuynaC2U](https://testflight.apple.com/join/kuynaC2U) | Y | 2026-10-26 |
 | Whelk: Private AI Platform | [https://testflight.apple.com/join/qGguG8u2](https://testflight.apple.com/join/qGguG8u2) | Y | 2026-08-24 |
 | WhoWhom | [https://testflight.apple.com/join/MJYg86PA](https://testflight.apple.com/join/MJYg86PA) | Y | 2026-12-14 |
@@ -1122,9 +1123,9 @@ _⚠️ These 85 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (56 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (57 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 56 apps are currently accepting new testers! Click the links to join._
+_✅ These 57 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1180,6 +1181,7 @@ _✅ These 56 apps are currently accepting new testers! Click the links to join.
 | Tattoo Stencil Maker: Printer | [https://testflight.apple.com/join/nAVu1vj4](https://testflight.apple.com/join/nAVu1vj4) | Y | 2026-12-17 |
 | The Thorn Crown: Tower Defense | [https://testflight.apple.com/join/EddzMBp6](https://testflight.apple.com/join/EddzMBp6) | Y | 2026-10-30 |
 | VeSync | [https://testflight.apple.com/join/fJBKUFNX](https://testflight.apple.com/join/fJBKUFNX) | Y | 2026-02-02 |
+| WhatsKee | [https://testflight.apple.com/join/UMZg5AcQ](https://testflight.apple.com/join/UMZg5AcQ) | Y | 2026-12-31 |
 | What’s New | [https://testflight.apple.com/join/kuynaC2U](https://testflight.apple.com/join/kuynaC2U) | Y | 2026-10-26 |
 | Yattee | [https://testflight.apple.com/join/jTWDHuZE](https://testflight.apple.com/join/jTWDHuZE) | Y | 2026-12-25 |
 | Zenith of Empires: RTS | [https://testflight.apple.com/join/Qd2AJdbe](https://testflight.apple.com/join/Qd2AJdbe) | Y | 2026-12-13 |
@@ -1241,9 +1243,9 @@ _⚠️ These 6 apps have reached their tester limit. Try checking back later._
 ## macOS App List
 
 <details open>
-<summary><strong>Available (31 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (32 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 31 apps are currently accepting new testers! Click the links to join._
+_✅ These 32 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1276,6 +1278,7 @@ _✅ These 31 apps are currently accepting new testers! Click the links to join.
 | Screen Mirror and Control | [https://testflight.apple.com/join/zlnbGVKx](https://testflight.apple.com/join/zlnbGVKx) | Y | 2026-04-02 |
 | Starlight VPN | [https://testflight.apple.com/join/VfQwnC67](https://testflight.apple.com/join/VfQwnC67) | Y | 2026-08-03 |
 | Stash — Visual Bookmarks | [https://testflight.apple.com/join/StmCpgpn](https://testflight.apple.com/join/StmCpgpn) | Y | 2026-08-24 |
+| WhatsKee | [https://testflight.apple.com/join/UMZg5AcQ](https://testflight.apple.com/join/UMZg5AcQ) | Y | 2026-12-31 |
 | Yattee | [https://testflight.apple.com/join/jTWDHuZE](https://testflight.apple.com/join/jTWDHuZE) | Y | 2026-12-25 |
 | Zenith of Empires: RTS | [https://testflight.apple.com/join/Qd2AJdbe](https://testflight.apple.com/join/Qd2AJdbe) | Y | 2026-12-13 |
 
