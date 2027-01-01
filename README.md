@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (349 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (350 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 349 apps are currently accepting new testers! Click the links to join._
+_✅ These 350 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -252,6 +252,7 @@ _✅ These 349 apps are currently accepting new testers! Click the links to join
 | Rize: Daily Skill Missions | [https://testflight.apple.com/join/gwYy6GNr](https://testflight.apple.com/join/gwYy6GNr) | Y | 2026-12-13 |
 | RocketChat | [https://testflight.apple.com/join/3gcYeoMr](https://testflight.apple.com/join/3gcYeoMr) | Y | 2025-12-22 |
 | Row Counter: Skeino Knitting | [https://testflight.apple.com/join/9eE1sG7X](https://testflight.apple.com/join/9eE1sG7X) | Y | 2026-12-17 |
+| RUSH ULTIMATE | [https://testflight.apple.com/join/sr68yCRz](https://testflight.apple.com/join/sr68yCRz) | Y | 2027-01-01 |
 | Ruuvi Station | [https://testflight.apple.com/join/loHFrEV1](https://testflight.apple.com/join/loHFrEV1) | Y | 2025-12-22 |
 | S1 Mufu | [https://testflight.apple.com/join/KwboYTNt](https://testflight.apple.com/join/KwboYTNt) | Y | 2026-12-01 |
 | Salam | [https://testflight.apple.com/join/IjXpQtAo](https://testflight.apple.com/join/IjXpQtAo) | Y | 2026-03-20 |
