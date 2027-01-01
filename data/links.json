@@ -8896,6 +8896,15 @@
         "ipados"
       ],
       "last_modify": "2027-01-01"
+    },
+    "FsefgKvB": {
+      "app_name": "Merge Galaxy: Cosmic Puzzle",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2027-01-01"
     }
   }
 }
