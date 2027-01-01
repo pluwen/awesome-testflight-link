@@ -8887,6 +8887,15 @@
         "macos"
       ],
       "last_modify": "2026-12-31"
+    },
+    "mpdbtEmD": {
+      "app_name": "LinkMark",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2027-01-01"
     }
   }
 }

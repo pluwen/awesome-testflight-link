@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (347 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (348 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 347 apps are currently accepting new testers! Click the links to join._
+_✅ These 348 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -160,6 +160,7 @@ _✅ These 347 apps are currently accepting new testers! Click the links to join
 | LifeOS Beta | [https://testflight.apple.com/join/nundd6bS](https://testflight.apple.com/join/nundd6bS) | Y | 2026-08-24 |
 | LIFX | [https://testflight.apple.com/join/TYoQEz4T](https://testflight.apple.com/join/TYoQEz4T) | Y | 2025-12-22 |
 | Lily Money | [https://testflight.apple.com/join/vkFytBaz](https://testflight.apple.com/join/vkFytBaz) | Y | 2026-11-20 |
+| LinkMark | [https://testflight.apple.com/join/mpdbtEmD](https://testflight.apple.com/join/mpdbtEmD) | Y | 2027-01-01 |
 | Lupora | [https://testflight.apple.com/join/zjj57upc](https://testflight.apple.com/join/zjj57upc) | Y | 2026-08-24 |
 | MacroDaily: Calories & Macros | [https://testflight.apple.com/join/KpMbapsP](https://testflight.apple.com/join/KpMbapsP) | Y | 2026-11-23 |
 | Marionette VNC Screen Sharing | [https://testflight.apple.com/join/SPfPsPTt](https://testflight.apple.com/join/SPfPsPTt) | Y | 2026-12-07 |
@@ -1123,9 +1124,9 @@ _⚠️ These 86 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (59 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (60 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 59 apps are currently accepting new testers! Click the links to join._
+_✅ These 60 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1158,6 +1159,7 @@ _✅ These 59 apps are currently accepting new testers! Click the links to join.
 | Horde Control | [https://testflight.apple.com/join/vkaCN44H](https://testflight.apple.com/join/vkaCN44H) | Y | 2026-10-20 |
 | Larari | [https://testflight.apple.com/join/mWfCau5D](https://testflight.apple.com/join/mWfCau5D) | Y | 2026-10-20 |
 | Laterne Player | [https://testflight.apple.com/join/tn4ASKvt](https://testflight.apple.com/join/tn4ASKvt) | Y | 2026-12-02 |
+| LinkMark | [https://testflight.apple.com/join/mpdbtEmD](https://testflight.apple.com/join/mpdbtEmD) | Y | 2027-01-01 |
 | Meow - Smart VPN | [https://testflight.apple.com/join/HSptQN3h](https://testflight.apple.com/join/HSptQN3h) | Y | 2026-08-05 |
 | Mons: SSH & Agent Terminal | [https://testflight.apple.com/join/QrKBvj5S](https://testflight.apple.com/join/QrKBvj5S) | Y | 2026-12-21 |
 | Moon FM - The Podcasts App | [https://testflight.apple.com/join/c6NtF2xP](https://testflight.apple.com/join/c6NtF2xP) | Y | 2026-09-27 |
