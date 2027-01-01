@@ -1669,11 +1669,11 @@
     },
     "Lgmzxy7Y": {
       "app_name": "IFTTT",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-18"
+      "last_modify": "2027-01-01"
     },
     "Y9yo0X5t": {
       "app_name": "IMDb: Movies & TV Shows",
@@ -2029,11 +2029,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Office",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-15"
+      "last_modify": "2027-01-01"
     },
     "LtgPLzrQ": {
       "app_name": "Microsoft OneDrive",
@@ -2045,11 +2045,11 @@
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-01"
     },
     "yhIhAvjp": {
       "app_name": "Microsoft SwiftKey Keyboard",
@@ -2757,11 +2757,11 @@
     },
     "Kts3HqEj": {
       "app_name": "Pyto-Python IDE",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-14"
+      "last_modify": "2027-01-01"
     },
     "VCIvwk2g": {
       "app_name": "Quantumult X",
@@ -2790,11 +2790,11 @@
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20"
+      "last_modify": "2027-01-01"
     },
     "rMvVgTFC": {
       "app_name": "R.I.D.E",
@@ -4639,11 +4639,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-30"
+      "last_modify": "2027-01-01"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -4937,11 +4937,11 @@
     },
     "PxpSW79P": {
       "app_name": "Shadow PC beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-01"
     },
     "TFhYeUyJ": {
       "app_name": "AliExpress - Shopping App beta",
@@ -5289,11 +5289,11 @@
     },
     "hw76phYi": {
       "app_name": "Microsoft Word",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-01"
     },
     "3lIiz1eZ": {
       "app_name": "Microsoft Excel",
@@ -5337,11 +5337,11 @@
     },
     "qC1ZnReJ": {
       "app_name": "Minecraft Preview",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-01"
+      "last_modify": "2027-01-01"
     },
     "0trOIdJj": {
       "app_name": "Locus",
@@ -5889,11 +5889,11 @@
     },
     "iSTXkF4K": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-28"
+      "last_modify": "2027-01-01"
     },
     "dTUO1uyt": {
       "app_name": "番茄小说 - 热门短剧全本小说电子书阅读器",
@@ -6059,11 +6059,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-19"
+      "last_modify": "2027-01-01"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6140,11 +6140,11 @@
     },
     "2oZuwSHJ": {
       "app_name": "Angel Live - tvOS",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "tvos"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-01"
     },
     "4GWAwNsU": {
       "app_name": "Focus – Productivity Timer",
@@ -6526,14 +6526,14 @@
     },
     "fV1dvwAq": {
       "app_name": "Cali Pages",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios",
         "ipados",
         "macos",
         "visionos"
       ],
-      "last_modify": "2026-06-03"
+      "last_modify": "2027-01-01"
     },
     "kNze5fKq": {
       "app_name": "Auki",
@@ -7010,12 +7010,12 @@
     },
     "69PadvA5": {
       "app_name": "Emma’s Library",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-01"
     },
     "nmkzuzVj": {
       "app_name": "Kitchen Agent for Chefs",
@@ -7071,12 +7071,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-01"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7522,11 +7522,11 @@
     },
     "BzeDCYX4": {
       "app_name": "NPMusic",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-08-31"
+      "last_modify": "2027-01-01"
     },
     "VgpEmwmD": {
       "app_name": "Azalea Pets",
@@ -7764,11 +7764,11 @@
     },
     "EnFsKYQ1": {
       "app_name": "OpenCode",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-09"
+      "last_modify": "2027-01-01"
     },
     "TBxWaPBr": {
       "app_name": "Spohad",
@@ -7956,15 +7956,6 @@
         "ios"
       ],
       "last_modify": "2026-10-30"
-    },
-    "urXcQG8n": {
-      "app_name": "Sudoku Mori: Daily Puzzles",
-      "status": "D",
-      "tables": [
-        "ios",
-        "ipados"
-      ],
-      "last_modify": "2026-12-01"
     },
     "CEW4P5cG": {
       "app_name": "陀螺對戰",
@@ -8285,12 +8276,12 @@
     },
     "bnXYWrVp": {
       "app_name": "Plainer - Notes and Planning",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-01"
     },
     "SPfPsPTt": {
       "app_name": "Marionette VNC Screen Sharing",
