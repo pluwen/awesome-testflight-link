@@ -6,4 +6,6 @@ __pycache__/
 .venv/
 .claude/
 .agents/
+.pi-lens.json
+AGENTS.md
 *.log
