@@ -8921,6 +8921,14 @@
         "ipados"
       ],
       "last_modify": "2027-01-02"
+    },
+    "MhkrveHk": {
+      "app_name": "Echoes: Strategy Card Game",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2027-01-02"
     }
   }
 }

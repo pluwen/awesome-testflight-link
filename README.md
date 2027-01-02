@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (348 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (349 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 348 apps are currently accepting new testers! Click the links to join._
+_✅ These 349 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -94,6 +94,7 @@ _✅ These 348 apps are currently accepting new testers! Click the links to join
 | Dust: Rally | [https://testflight.apple.com/join/mFCXvEb9](https://testflight.apple.com/join/mFCXvEb9) | Y | 2026-12-21 |
 | Easy List Plan | [https://testflight.apple.com/join/7qcqzkuD](https://testflight.apple.com/join/7qcqzkuD) | Y | 2026-06-03 |
 | EchoDrop | [https://testflight.apple.com/join/42j8T4ns](https://testflight.apple.com/join/42j8T4ns) | Y | 2026-08-24 |
+| Echoes: Strategy Card Game | [https://testflight.apple.com/join/MhkrveHk](https://testflight.apple.com/join/MhkrveHk) | Y | 2027-01-02 |
 | Echune | [https://testflight.apple.com/join/h12eEUTT](https://testflight.apple.com/join/h12eEUTT) | Y | 2026-12-28 |
 | Element X - Secure Chat & Call | [https://testflight.apple.com/join/uZbeZCOi](https://testflight.apple.com/join/uZbeZCOi) | Y | 2025-12-22 |
 | Elevate - Brain Training Games | [https://testflight.apple.com/join/IGNkcVTL](https://testflight.apple.com/join/IGNkcVTL) | Y | 2026-06-04 |
