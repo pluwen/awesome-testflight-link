@@ -25,9 +25,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 ## iOS App List
 
 <details open>
-<summary><strong>Available (347 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (348 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 347 apps are currently accepting new testers! Click the links to join._
+_✅ These 348 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -58,6 +58,7 @@ _✅ These 347 apps are currently accepting new testers! Click the links to join
 | Brave | [https://testflight.apple.com/join/Trcbh1o3](https://testflight.apple.com/join/Trcbh1o3) | Y | 2026-11-12 |
 | Bravo Ledger | [https://testflight.apple.com/join/cUyuGdb9](https://testflight.apple.com/join/cUyuGdb9) | Y | 2026-10-26 |
 | Buffer: Social Media Manager | [https://testflight.apple.com/join/DOpMcusn](https://testflight.apple.com/join/DOpMcusn) | Y | 2025-12-22 |
+| BuildingScanner App | [https://testflight.apple.com/join/zCEQFJEN](https://testflight.apple.com/join/zCEQFJEN) | Y | 2027-01-02 |
 | Bundle - Chat, Docs & Mail | [https://testflight.apple.com/join/HU5pgy72](https://testflight.apple.com/join/HU5pgy72) | Y | 2026-12-25 |
 | Burden: Purchase Check | [https://testflight.apple.com/join/ze5Bhrkc](https://testflight.apple.com/join/ze5Bhrkc) | Y | 2026-09-09 |
 | Canvases | [https://testflight.apple.com/join/65RCk8Xh](https://testflight.apple.com/join/65RCk8Xh) | Y | 2026-08-24 |
@@ -1126,9 +1127,9 @@ _⚠️ These 86 apps have reached their tester limit. Try checking back later._
 ## iPadOS App List
 
 <details open>
-<summary><strong>Available (59 apps)</strong> - Apps currently accepting new testers</summary>
+<summary><strong>Available (60 apps)</strong> - Apps currently accepting new testers</summary>
 
-_✅ These 59 apps are currently accepting new testers! Click the links to join._
+_✅ These 60 apps are currently accepting new testers! Click the links to join._
 
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
@@ -1138,6 +1139,7 @@ _✅ These 59 apps are currently accepting new testers! Click the links to join.
 | BitMatch: Verified Offload | [https://testflight.apple.com/join/eYvCADyn](https://testflight.apple.com/join/eYvCADyn) | Y | 2026-12-10 |
 | Bloop & Bling | [https://testflight.apple.com/join/SJQXDRN9](https://testflight.apple.com/join/SJQXDRN9) | Y | 2026-12-25 |
 | Bravo Ledger | [https://testflight.apple.com/join/cUyuGdb9](https://testflight.apple.com/join/cUyuGdb9) | Y | 2026-10-26 |
+| BuildingScanner App | [https://testflight.apple.com/join/zCEQFJEN](https://testflight.apple.com/join/zCEQFJEN) | Y | 2027-01-02 |
 | Bundle - Chat, Docs & Mail | [https://testflight.apple.com/join/HU5pgy72](https://testflight.apple.com/join/HU5pgy72) | Y | 2026-12-25 |
 | Burden: Purchase Check | [https://testflight.apple.com/join/ze5Bhrkc](https://testflight.apple.com/join/ze5Bhrkc) | Y | 2026-09-09 |
 | CubeRoots Ivy | [https://testflight.apple.com/join/bKeCDTcj](https://testflight.apple.com/join/bKeCDTcj) | Y | 2026-07-22 |

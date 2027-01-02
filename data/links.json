@@ -8912,6 +8912,15 @@
         "ios"
       ],
       "last_modify": "2027-01-01"
+    },
+    "zCEQFJEN": {
+      "app_name": "BuildingScanner App",
+      "status": "Y",
+      "tables": [
+        "ios",
+        "ipados"
+      ],
+      "last_modify": "2027-01-02"
     }
   }
 }
