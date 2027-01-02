@@ -1,0 +1,8 @@
+{
+  "ignore": [
+    "data/links.json"
+  ],
+  "lsp": {
+    "disabledServers": ["typos-lsp"]
+  }
+}
